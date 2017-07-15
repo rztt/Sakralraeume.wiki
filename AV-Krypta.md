@@ -2,6 +2,7 @@
 
 **Bilder:**
 * [Innenansicht](https://www.facebook.com/AV.BF.MT/photos/a.991593417555864.1073741829.988684477846758/1004500499598489/?type=3&theater)
+* [Grabplatten](https://www.facebook.com/AV.BF.MT/photos/a.991593417555864.1073741829.988684477846758/1004500382931834/?type=3&theater)
 
 **Norbert Lindner:**
 Brüder und Patres, die in der österreichischen Minoritenprovinz tätig waren, sind an vielen Orten begraben. Grabstätten gibt es bei allen Konventen. So ist Bruder Heliodor, langjähriger Mitarbeiter in der Pfarrkanzlei, im Konventsgrab in Graz begraben. Pater Landulf, der verdiente Bibliothekar, wurde am Friedhof von Asparn an der Zaya begraben. So gibt es auch am Wiener Zentralfriedhof ein Grab der österreichischen Minoritenprovinz.
