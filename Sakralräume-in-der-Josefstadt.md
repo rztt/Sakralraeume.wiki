@@ -36,7 +36,7 @@
 1. [Hauskapelle der Claretiner](Hauskapelle-der-Claretiner)
 1. [Linienwallkapelle](Linienwallkapelle)
 1. [Blindeninstitut](Blindeninstitut)
-1. Frauenhospiz, Feldgasse 9 	
+1. [Frauenhospiz](Frauenhospiz)
 ### sonstige Gebäude und Räume
 1. Methodistenkirche, Bennogasse 11 	
 1. Islam. Schulungszentrum, Bennogasse (Laudongasse 56) 	
