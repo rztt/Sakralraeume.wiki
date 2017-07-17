@@ -6,17 +6,17 @@
 1. [Krypta unter der Kirche](https://github.com/rztt/Sakralraeume/wiki/AV-Krypta)
 1. [Hauskapelle des Minoritenkonvents](https://github.com/rztt/Sakralraeume/wiki/Kapelle-im-Minoritenkonvent)
 1. [P. Kolbe Kapelle](https://github.com/rztt/Sakralraeume/wiki/P.-Kolbe-Kapelle)
-1. [Kapelle des Antoniusseminars](https://github.com/rztt/Sakralraeume/wiki/Kapelle-des-Antoniusseminars-historisch) (historisch)
+1. _[Kapelle des Antoniusseminars](https://github.com/rztt/Sakralraeume/wiki/Kapelle-des-Antoniusseminars-historisch) (historisch)_
 1. [Kapelle des Antoniusseminars](https://github.com/rztt/Sakralraeume/wiki/Kapelle-des-Antoniusseminars-aktuell) (aktuell)
 1. [Kapelle der Preshitharam Missionsschwestern](https://github.com/rztt/Sakralraeume/wiki/Preshitharam-Missionsschwestern)
 1. [Styler Missionsschwestern (SspS)](https://github.com/rztt/Sakralraeume/wiki/Styler-Missionsschwestern)
 1. [Schwestern Jesu (SSJ)](https://github.com/rztt/Sakralraeume/wiki/Schwestern-Jesu) 	
 1. [Kapelle im Landesgericht](https://github.com/rztt/Sakralraeume/wiki/Kapelle-im-Landesgericht)
-1. [Kapelle im Inquisitenspital](https://github.com/rztt/Sakralraeume/wiki/Kapelle-im-Inquisitenspital)
+1. _[Kapelle im Inquisitenspital](https://github.com/rztt/Sakralraeume/wiki/Kapelle-im-Inquisitenspital)_
 1. Justizanstalt Josefstadt (=Landesgericht????) 	Dr.Kuhn anfragen
-1. [Privatkapelle, Alserstrasse 7](https://github.com/rztt/Sakralraeume/wiki/Privatkapelle-Alserstrasse-7) 	
+1. _[Privatkapelle, Alserstrasse 7](https://github.com/rztt/Sakralraeume/wiki/Privatkapelle-Alserstrasse-7)_
 1. St. Anna Kinderspital 	
-1. [Kapelle im Studentenheim Korotan](https://github.com/rztt/Sakralraeume/wiki/Kapelle-Kortan)
+1. _[Kapelle im Studentenheim Korotan](https://github.com/rztt/Sakralraeume/wiki/Kapelle-Kortan)_
 ### sonstige Gebäude und Räume
 1. ev. Kapelle im Landesgericht
 1. Jüdischer Gebetsraum im Landesgericht 	Landesgerichtsstr. 11 	
