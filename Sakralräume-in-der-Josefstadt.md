@@ -60,7 +60,8 @@
 1. Neudeggergasse 10, priv. Hauskapelle 	Mag.Völkel
 1. Anbetungskapelle (neben detr Pfarrkanzlei, ehem. Pfarrerbüro) 	
 ### sonstige Gebäude und Räume
-1. Synagoge Neudeggergasse, jüdisches Bethaus 	H & H Rupertsberger
+1. [Synagoge Neudeggergasse](Synagoge-Neudeggergasse)
+1. [Synagoge Neudeggergasse](https://github.com/rztt/Sakralraeume/wiki/Synagoge-Neudeggergasse), jüdisches Bethaus 	H & H Rupertsberger
 1. Gemeinde Tulpengasse 	
 1. Kirche Jesu Christi der Heiligen der Letzten Tage 	Florianigase 7 (?) 	
 ## Pfarre Altlerchenfeld
