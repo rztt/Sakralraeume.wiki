@@ -6,11 +6,11 @@
 1. [Krypta unter der Kirche](https://github.com/rztt/Sakralraeume/wiki/AV-Krypta)
 1. [Kapelle im Landesgericht](https://github.com/rztt/Sakralraeume/wiki/Kapelle-im-Landesgericht)
 1. [Kapelle im Inquisitenspital](https://github.com/rztt/Sakralraeume/wiki/Kapelle-im-Inquisitenspital)
-1. Hauskapelle des Minoritenkonvents 	Alserstraße 17
-1. P. Kolbe Kapelle 	Alserstraße 17 	
-1. Kapelle des Antoniusseminars (historisch) 	Alserstraße 17 	
-1. Kapelle des Antoniusseminars (aktuell) 	Alserstraße 17 	
-1. Preshitharam Missionsschwestern 	
+1. [Hauskapelle des Minoritenkonvents](https://github.com/rztt/Sakralraeume/wiki/Kapelle-im-Minoritenkonvent)
+1. [P. Kolbe Kapelle](https://github.com/rztt/Sakralraeume/wiki/P.-Kolbe-Kapelle)
+1. [Kapelle des Antoniusseminars](https://github.com/rztt/Sakralraeume/wiki/Antoniusseminar-historisch) (historisch)
+1. [Kapelle des Antoniusseminars](https://github.com/rztt/Sakralraeume/wiki/Antoniusseminar-aktuell) (aktuell)
+1. [Kapelle der Preshitharam Missionsschwestern](https://github.com/rztt/Sakralraeume/wiki/Preshitharam-Missionsschwestern)
 1. Styler Missionsschwestern (SspS) ?? 	
 1. Schwestern Jesu (SSJ) ?? 	
 1. Justizanstalt Josefstadt (=Landesgericht????) 	Dr.Kuhn anfragen
