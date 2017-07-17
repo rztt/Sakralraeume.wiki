@@ -32,8 +32,8 @@
 1. [Marienkapelle](Marienkapelle) (in der Pfarrkirche) 	
 1. [Polizeiliches Anhaltelager](Polizeiliches-Anhaltelager)
 1. [Elisabethheim](Elisabethheim)
-1. Kapelle Unbeflecktes Herz Mariä (Bennogasse 21) 	
-1. Hauskapelle der Claretiner (5. Stock) 	
+1. [Kapelle Unbeflecktes Herz Mariä](Kapelle-Unbeflecktes-Herz-Mariae)	
+1. [Hauskapelle der Claretiner](Hauskapelle der Claretiner)
 1. [Linienwallkapelle](Linienwallkapelle)
 1. Blindeninstitut 	Murauer
 1. Frauenhospiz, Feldgasse 9 	
