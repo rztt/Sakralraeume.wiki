@@ -1,7 +1,7 @@
 **Adresse:**  Kinderspitalgasse 6
 
 **Bilder:**
-*
+* [Innenansicht](http://www.diakon.at/Sakralbauten/041.JPG)
 
 **Norbert Lindner:**
 1848, bei Bau des Krankenhauses wurde eine Kapelle eingerichtet. Am 1. Juni 1877
