@@ -2,7 +2,7 @@
 
 **Bilder:**
 * [Außenansicht](https://www.facebook.com/AV.BF.MT/photos/a.991593417555864.1073741829.988684477846758/1002312029817336/?type=3&theater) (c) Gerhard Schmitt ?
-* [Außenansicht]https://www.facebook.com/AV.BF.MT/photos/a.991593417555864.1073741829.988684477846758/1002312009817338/?type=3&theater) aus der Florianigasse 
+* [Außenansicht](https://www.facebook.com/AV.BF.MT/photos/a.991593417555864.1073741829.988684477846758/1002312009817338/?type=3&theater) aus der Florianigasse 
 * [Innenansicht](https://www.facebook.com/AV.BF.MT/photos/a.991593417555864.1073741829.988684477846758/1002312023150670/?type=3&theater) mit Fastentuch am Hochaltar
 * [Innenansicht](https://www.facebook.com/AV.BF.MT/photos/a.991593417555864.1073741829.988684477846758/1002312053150667/?type=3&theater)
 * [Kinderecke](https://www.facebook.com/AV.BF.MT/photos/a.991593417555864.1073741829.988684477846758/1002312073150665/?type=3&theater)
