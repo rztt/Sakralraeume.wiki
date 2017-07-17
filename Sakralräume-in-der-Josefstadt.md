@@ -38,8 +38,8 @@
 1. _[Blindeninstitut](Blindeninstitut)_
 1. _[Frauenhospiz](Frauenhospiz)_
 ### sonstige Gebäude und Räume
-1. [Methodistenkirche](Methodistenkirche), Bennogasse 11 	
-1. [Islamisches Schulungszentrum](Islamisches Schulungszentrum), Bennogasse (Laudongasse 56) 	
+1. [Methodistenkirche](Methodistenkirche)
+1. [Islamisches Schulungszentrum](Islamisches-Schulungszentrum)
 ## Pfarre Maria Treu
 ### r.k. Gebäude und Räume
 1. [Pfarrkirche Maria Treu](Pfarrkirche-Maria-Treu)
