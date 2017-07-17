@@ -31,15 +31,15 @@
 1. [Pfarrkirche St. Franziskus Seraphicus](Pfarrkirche-St.Franziskus-Seraphicus)
 1. [Marienkapelle](Marienkapelle) (in der Pfarrkirche) 	
 1. [Polizeiliches Anhaltelager](Polizeiliches-Anhaltelager)
-1. [Elisabethheim](Elisabethheim)
+1. _[Elisabethheim](Elisabethheim)_
 1. [Kapelle Unbeflecktes Herz Mariä](Kapelle-Unbeflecktes-Herz-Mariae)	
 1. [Hauskapelle der Claretiner](Hauskapelle-der-Claretiner)
-1. [Linienwallkapelle](Linienwallkapelle)
-1. [Blindeninstitut](Blindeninstitut)
-1. [Frauenhospiz](Frauenhospiz)
+1. _[Linienwallkapelle](Linienwallkapelle)_
+1. _[Blindeninstitut](Blindeninstitut)_
+1. _[Frauenhospiz](Frauenhospiz)_
 ### sonstige Gebäude und Räume
-1. Methodistenkirche, Bennogasse 11 	
-1. Islam. Schulungszentrum, Bennogasse (Laudongasse 56) 	
+1. [Methodistenkirche](Methodistenkirche), Bennogasse 11 	
+1. [Islamisches Schulungszentrum](Islamisches Schulungszentrum), Bennogasse (Laudongasse 56) 	
 ## Pfarre Maria Treu
 ### r.k. Gebäude und Räume
 1. [Pfarrkirche Maria Treu](Pfarrkirche-Maria-Treu)
