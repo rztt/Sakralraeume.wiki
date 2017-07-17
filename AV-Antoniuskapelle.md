@@ -2,6 +2,7 @@
 
 **Bilder:**
 * [Innenansicht](https://www.facebook.com/AV.BF.MT/photos/a.991593417555864.1073741829.988684477846758/1001126613269211/?type=3&theater) (c) P. Dariusz (?)
+* [Innenansicht](https://www.facebook.com/AV.BF.MT/photos/a.991593417555864.1073741829.988684477846758/1050646864983852/?type=3&theater)
 
 **Norbert Lindner:**
 Die Antoniuskapelle gehört dem Minoritenorden. Die Alserkirche gehört der Erzdiözese Wien. Die Antoniuskapelle ist im 20. Jahrhundert an das Kloster angebaut worden.
