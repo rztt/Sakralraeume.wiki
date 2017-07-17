@@ -8,7 +8,7 @@
 1. [P. Kolbe Kapelle](P.-Kolbe-Kapelle)
 1. _[Kapelle des Antoniusseminars](Kapelle-des-Antoniusseminars-historisch) (historisch)_
 1. [Kapelle des Antoniusseminars](Kapelle-des-Antoniusseminars-aktuell) (aktuell)
-1. [Kapelle der Preshitharam Missionsschwestern]Preshitharam-Missionsschwestern)
+1. [Kapelle der Preshitharam Missionsschwestern](Preshitharam-Missionsschwestern)
 1. [Styler Missionsschwestern (SspS)](Styler-Missionsschwestern)
 1. [Schwestern Jesu (SSJ)](Schwestern-Jesu) 	
 1. [Kapelle im Landesgericht](Kapelle-im-Landesgericht)
