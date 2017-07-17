@@ -1,7 +1,7 @@
 **Adresse:** Landesgerichtsstr. 11 	
 
 **Bilder:**
-* [Innenansicht]
+* [Innenansicht](http://www.diakon.at/Sakralbauten/117.JPG)
 
 **Norbert Lindner:**
 Die evangelische Kapelle ist der Probenraum für die interreligiöse Scola.
