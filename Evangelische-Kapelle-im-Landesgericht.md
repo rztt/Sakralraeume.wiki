@@ -2,3 +2,6 @@
 
 **Bilder:**
 * [Innenansicht]
+
+**Norbert Lindner:**
+Die evangelische Kapelle ist der Probenraum für die interreligiöse Scola.
