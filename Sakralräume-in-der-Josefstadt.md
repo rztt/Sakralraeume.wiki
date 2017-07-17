@@ -31,7 +31,7 @@
 1. [Pfarrkirche St. Franziskus Seraphicus](Pfarrkirche-St.Franziskus-Seraphicus)
 1. [Marienkapelle](Marienkapelle) (in der Pfarrkirche) 	
 1. [Polizeiliches Anhaltelager](Polizeiliches-Anhaltelager)
-1. Elisabethheim , Blindengasse 44 	
+1. [Elisabethheim](Elisabethheim)
 1. Kapelle Unbeflecktes Herz Mariä (Bennogasse 21) 	
 1. Hauskapelle der Claretiner (5. Stock) 	
 1. [Linienwallkapelle](Linienwallkapelle)
