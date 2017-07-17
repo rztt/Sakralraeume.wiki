@@ -5,6 +5,7 @@
 * Darstellung der [Dreifaltigkeit](https://www.facebook.com/AV.BF.MT/photos/a.991593417555864.1073741829.988684477846758/997654816949724/?type=3&theater) über dem Kirchenportal
 * [Innenansicht](https://www.facebook.com/AV.BF.MT/photos/a.991593417555864.1073741829.988684477846758/997654800283059/?type=3&theater)
 * [Hochaltar](https://www.facebook.com/AV.BF.MT/photos/a.991593417555864.1073741829.988684477846758/997654763616396/?type=3&theater)
+* Postkarte aus Norbert Lindner: Spaziergang
 ![Postkarte aus Norbert Lindner: Spaziergang](http://www.diakon.at/Sakralbauten/AV%20(c)%20Norbert%20Lindner.jpg)
 * [Buch aus Sammlung Norbert Lindner](http://www.diakon.at/Sakralbauten/AV--K28.pdf)
 
