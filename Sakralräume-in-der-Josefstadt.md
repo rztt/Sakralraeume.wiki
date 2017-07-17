@@ -11,7 +11,7 @@
 1. [Kapelle des Antoniusseminars](https://github.com/rztt/Sakralraeume/wiki/Kapelle-des-Antoniusseminars-historisch) (historisch)
 1. [Kapelle des Antoniusseminars](https://github.com/rztt/Sakralraeume/wiki/Kapelle-des-Antoniusseminars-aktuell) (aktuell)
 1. [Kapelle der Preshitharam Missionsschwestern](https://github.com/rztt/Sakralraeume/wiki/Preshitharam-Missionsschwestern)
-1. Styler Missionsschwestern (SspS) ?? 	
+1. [Styler Missionsschwestern (SspS)](https://github.com/rztt/Sakralraeume/wiki/Styler-Missionsschwestern)
 1. [Schwestern Jesu (SSJ)](https://github.com/rztt/Sakralraeume/wiki/Schwestern-Jesu) 	
 1. Justizanstalt Josefstadt (=Landesgericht????) 	Dr.Kuhn anfragen
 1. Kapelle, Alserstrasse 7 	
