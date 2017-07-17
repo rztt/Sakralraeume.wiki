@@ -14,7 +14,7 @@
 1. [Kapelle im Landesgericht](https://github.com/rztt/Sakralraeume/wiki/Kapelle-im-Landesgericht)
 1. [Kapelle im Inquisitenspital](https://github.com/rztt/Sakralraeume/wiki/Kapelle-im-Inquisitenspital)
 1. Justizanstalt Josefstadt (=Landesgericht????) 	Dr.Kuhn anfragen
-1. Kapelle, Alserstrasse 7 	
+1. [Privatkapelle, Alserstrasse 7](https://github.com/rztt/Sakralraeume/wiki/Privatkapelle-Alserstrasse-7) 	
 1. St. Anna Kinderspital 	
 1. [Kapelle im Studentenheim Korotan](https://github.com/rztt/Sakralraeume/wiki/Kapelle-Kortan)
 ### sonstige Gebäude und Räume
