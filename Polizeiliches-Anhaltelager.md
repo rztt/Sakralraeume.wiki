@@ -1,7 +1,7 @@
 **Adresse:** Hernalser Gürtel 6-8
 
 **Bilder:**
-* [Einweihung](http://www.diakon.at/Einweihung-Anhaltezentrum.jpg)
+* [Einweihung](http://www.diakon.at/Sakralbauten/Einweihung-Anhaltezentrum.jpg)
 
 **Norbert Lindner:**
 Hier war einmal das Garnisonsgericht der K.u.k. Monarchie untergebracht
