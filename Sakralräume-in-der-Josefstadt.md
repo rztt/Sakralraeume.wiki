@@ -34,7 +34,7 @@
 1. Elisabethheim , Blindengasse 44 	
 1. Kapelle Unbeflecktes Herz Mariä (Bennogasse 21) 	
 1. Hauskapelle der Claretiner (5. Stock) 	
-1. Linienkapelle 	Gangelmayer
+1. [Linienwallkapelle](Linienwallkapelle)
 1. Blindeninstitut 	Murauer
 1. Frauenhospiz, Feldgasse 9 	
 ### sonstige Gebäude und Räume
