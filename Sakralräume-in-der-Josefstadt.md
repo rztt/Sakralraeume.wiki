@@ -27,13 +27,13 @@
 
 ## Pfarre Breitenfeld
 ### r.k. Gebäude und Räume
+1. [Pfarrkirche St. Franziskus Seraphicus](https://github.com/rztt/Sakralraeume/wiki/Pfarrkirche-St.Franziskus-Seraphicus)
+1. [Marienkapelle](https://github.com/rztt/Sakralraeume/wiki/Marienkapelle) (in der Pfarrkirche) 	
 1. Poliz. Anhaltelager – Hernalser Gürtel 6-8 	Weihestätte, Forsthuber
 1. Elisabethheim , Blindengasse 44 	
 1. Kapelle Unbeflecktes Herz Mariä (Bennogasse 21) 	
-1. Marienkapelle (in der Pfarrkirche) 	
 1. Hauskapelle der Claretiner (5. Stock) 	
-1. Pfarrkirche St. Franziskus Seraphicus 	Gangelmayer/Jansen
-1. Linienkapellen 	Gangelmayer
+1. Linienkapelle 	Gangelmayer
 1. Blindeninstitut 	Murauer
 1. Frauenhospiz, Feldgasse 9 	
 ### sonstige Gebäude und Räume
