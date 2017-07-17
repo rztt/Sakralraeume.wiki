@@ -1,5 +1,5 @@
 # Welcome to the Sakralräume Wiki!
-## Pfarre Alservorstadt
+## Pfarre Alservorstadt (Anteil im 8. Bezirk)
 ### r.k. Gebäude und Räume
 1. [Pfarrkirche Allerheiligste Dreifaltigkeit](Pfarrkirche-Allerheiligste-Dreifaltigkeit)
 1. [Antoniuskapelle](AV-Antoniuskapelle) (bei der Pfarrkirche)
@@ -63,6 +63,6 @@
 1. [Synagoge Neudeggergasse](Synagoge-Neudeggergasse)
 1. Gemeinde Tulpengasse 	
 1. Kirche Jesu Christi der Heiligen der Letzten Tage 	Florianigase 7 (?) 	
-## Pfarre Altlerchenfeld
+## Pfarre Altlerchenfeld (Anteil im 8. Bezirk)
 ### r.k. Gebäude und Räume
 ### sonstige Gebäude und Räume
