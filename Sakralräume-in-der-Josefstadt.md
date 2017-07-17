@@ -35,7 +35,7 @@
 1. [Kapelle Unbeflecktes Herz Mariä](Kapelle-Unbeflecktes-Herz-Mariae)	
 1. [Hauskapelle der Claretiner](Hauskapelle-der-Claretiner)
 1. [Linienwallkapelle](Linienwallkapelle)
-1. Blindeninstitut 	Murauer
+1. [Blindeninstitut](Blindeninstitut)
 1. Frauenhospiz, Feldgasse 9 	
 ### sonstige Gebäude und Räume
 1. Methodistenkirche, Bennogasse 11 	
