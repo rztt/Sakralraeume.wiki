@@ -51,7 +51,7 @@
 1. Anna Kapelle (Alserkaserne?) 	
 1. Taufkapelle (hinter der Sakristei) 	
 1. Friedhofskapelle d.Piaristen 	E.F. heraussuchen, Biba
-1. private [Hauskapelle der Familie Pfundner](Hauskapelle der Familie Pfundner)
+1. private [Hauskapelle der Familie Pfundner](Hauskapelle-der-Familie-Pfundner)
 1. Stuwo, Strozzigasse 	Ing.Pertl
 1. Palais Strozzi- Hauskapelle 	BDA (Gangelmayer?)
 1. Kapelle der Oblatinnen, Schönborngasse 14 	Hacker
