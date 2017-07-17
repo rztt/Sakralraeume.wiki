@@ -8,8 +8,8 @@
 1. [Kapelle im Inquisitenspital](https://github.com/rztt/Sakralraeume/wiki/Kapelle-im-Inquisitenspital)
 1. [Hauskapelle des Minoritenkonvents](https://github.com/rztt/Sakralraeume/wiki/Kapelle-im-Minoritenkonvent)
 1. [P. Kolbe Kapelle](https://github.com/rztt/Sakralraeume/wiki/P.-Kolbe-Kapelle)
-1. [Kapelle des Antoniusseminars](https://github.com/rztt/Sakralraeume/wiki/Kapelle-des-Antoniusseminar-historisch) (historisch)
-1. [Kapelle des Antoniusseminars](https://github.com/rztt/Sakralraeume/wiki/Kapelle-des-Antoniusseminar-aktuell) (aktuell)
+1. [Kapelle des Antoniusseminars](https://github.com/rztt/Sakralraeume/wiki/Kapelle-des-Antoniusseminars-historisch) (historisch)
+1. [Kapelle des Antoniusseminars](https://github.com/rztt/Sakralraeume/wiki/Kapelle-des-Antoniusseminars-aktuell) (aktuell)
 1. [Kapelle der Preshitharam Missionsschwestern](https://github.com/rztt/Sakralraeume/wiki/Preshitharam-Missionsschwestern)
 1. Styler Missionsschwestern (SspS) ?? 	
 1. Schwestern Jesu (SSJ) ?? 	
