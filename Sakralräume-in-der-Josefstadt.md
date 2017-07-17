@@ -18,17 +18,17 @@
 1. _[Kapelle im Studentenheim Korotan](Kapelle-Korotan)_
 1. _[Kapelle in der Confraternität](Kapelle-Confraternität)_
 ### sonstige Gebäude und Räume
-1. [Evangelische Kapelle im Landesgericht](https://github.com/rztt/Sakralraeume/wiki/Evangelische-Kapelle-im-Landesgericht)
-1. [Jüdischer Gebetsraum im Landesgericht](https://github.com/rztt/Sakralraeume/wiki/Jüdischer-Gebetsraum-im-Landesgericht)
-1. [Moschee im Landesgericht](https://github.com/rztt/Sakralraeume/wiki/Moschee-im-Landesgericht)
-1. [ehemaliger Hinrichtungsraum](https://github.com/rztt/Sakralraeume/wiki/Weiheraum) im Landesgericht für Strafsachen Wien 	
-1. _[Andachtsraum im St. Anna Kinderspital](https://github.com/rztt/Sakralraeume/wiki/Andachtsraum-im-St.Anna)_
-1. _[Andachtsraum in der Confraternität](https://github.com/rztt/Sakralraeume/wiki/Andachtsraum-Confraternität)_
+1. [Evangelische Kapelle im Landesgericht](Evangelische-Kapelle-im-Landesgericht)
+1. [Jüdischer Gebetsraum im Landesgericht](Jüdischer-Gebetsraum-im-Landesgericht)
+1. [Moschee im Landesgericht](Moschee-im-Landesgericht)
+1. [ehemaliger Hinrichtungsraum](Weiheraum) im Landesgericht für Strafsachen Wien 	
+1. _[Andachtsraum im St. Anna Kinderspital](Andachtsraum-im-St.Anna)_
+1. _[Andachtsraum in der Confraternität](Andachtsraum-Confraternität)_
 
 ## Pfarre Breitenfeld
 ### r.k. Gebäude und Räume
-1. [Pfarrkirche St. Franziskus Seraphicus](https://github.com/rztt/Sakralraeume/wiki/Pfarrkirche-St.Franziskus-Seraphicus)
-1. [Marienkapelle](https://github.com/rztt/Sakralraeume/wiki/Marienkapelle) (in der Pfarrkirche) 	
+1. [Pfarrkirche St. Franziskus Seraphicus](Pfarrkirche-St.Franziskus-Seraphicus)
+1. [Marienkapelle](Marienkapelle) (in der Pfarrkirche) 	
 1. Poliz. Anhaltelager – Hernalser Gürtel 6-8 	Weihestätte, Forsthuber
 1. Elisabethheim , Blindengasse 44 	
 1. Kapelle Unbeflecktes Herz Mariä (Bennogasse 21) 	
@@ -41,9 +41,9 @@
 1. Islam. Schulungszentrum, Bennogasse (Laudongasse 56) 	
 ## Pfarre Maria Treu
 ### r.k. Gebäude und Räume
+1. [Pfarrkirche Maria Treu](Pfarrkirche-Maria-Treu)
 1. Pfeilheim Kapelle – Pfeilgasse 6 	Hacker
 1. Gymnasiumkapelle 	
-1. Pfarrkirche Maria Treu 	Otto Biba anfragen, Kontaktaufnahme Familie Gotsy ?
 1. Kapelle der Schwestern in der Schönborngasse 	
 1. Antoniuskapelle (in der Pfarrkirche) 	
 1. Schmerzenskapelle (in der Pfarrkirche) 	
@@ -61,8 +61,6 @@
 1. Anbetungskapelle (neben detr Pfarrkanzlei, ehem. Pfarrerbüro) 	
 ### sonstige Gebäude und Räume
 1. [Synagoge Neudeggergasse](Synagoge-Neudeggergasse)
-
-jüdisches Bethaus 	H & H Rupertsberger
 1. Gemeinde Tulpengasse 	
 1. Kirche Jesu Christi der Heiligen der Letzten Tage 	Florianigase 7 (?) 	
 ## Pfarre Altlerchenfeld
