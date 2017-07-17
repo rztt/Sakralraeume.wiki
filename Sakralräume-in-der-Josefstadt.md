@@ -43,23 +43,22 @@
 ## Pfarre Maria Treu
 ### r.k. Gebäude und Räume
 1. [Pfarrkirche Maria Treu](Pfarrkirche-Maria-Treu)
-1. Pfeilheim Kapelle – Pfeilgasse 6 	Hacker
-1. Gymnasiumkapelle 	
-1. Kapelle der Schwestern in der Schönborngasse 	
-1. Antoniuskapelle (in der Pfarrkirche) 	
-1. Schmerzenskapelle (in der Pfarrkirche) 	
-1. Kapelle im ehemaligen Zimmer von P. Thaler 	
-1. Anna Kapelle (Alserkaserne?) 	
+1. Schmerzenskapelle (in der Pfarrkirche)
 1. Taufkapelle (hinter der Sakristei) 	
+1. Antoniuskapelle (in der Pfarrkirche)
+1. Kapelle im ehemaligen Zimmer von P. Thaler 	
+1. Anbetungskapelle (neben der Pfarrkanzlei, ehem. Pfarrerbüro) 	
+1. Gymnasiumkapelle
+1. Pfeilheim Kapelle – Pfeilgasse 6 	Hacker
+1. Kapelle der Oblatinnen, Schönborngasse 14 	Hacker
+1. Anna Kapelle (Alserkaserne? Reiterkaserne?) 	
 1. Friedhofskapelle d.Piaristen 	E.F. heraussuchen, Biba
 1. private [Hauskapelle der Familie Pfundner](Hauskapelle-der-Familie-Pfundner)
 1. Stuwo, Strozzigasse 	Ing.Pertl
 1. Palais Strozzi- Hauskapelle 	BDA (Gangelmayer?)
-1. Kapelle der Oblatinnen, Schönborngasse 14 	Hacker
 1. Palais Auersperg –Kapelle? 	
 1. Sanatorium Fürth Kapelle ? 	
 1. Neudeggergasse 10, priv. Hauskapelle 	Mag.Völkel
-1. Anbetungskapelle (neben detr Pfarrkanzlei, ehem. Pfarrerbüro) 	
 ### sonstige Gebäude und Räume
 1. [Synagoge Neudeggergasse](Synagoge-Neudeggergasse)
 1. Gemeinde Tulpengasse 	
