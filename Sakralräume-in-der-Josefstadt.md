@@ -15,7 +15,7 @@
 1. _[Kapelle im Inquisitenspital](Kapelle-im-Inquisitenspital)_
 1. _[Privatkapelle, Alserstrasse 7](Privatkapelle-Alserstrasse-7)_
 1. _[Kapelle im St. Anna Kinderspital](Kapelle-im-St.Anna)_
-1. _[Kapelle im Studentenheim Korotan](/Kapelle-Kortan)_
+1. _[Kapelle im Studentenheim Korotan](/Kapelle-Korotan)_
 1. _[Kapelle in der Confraternität](Kapelle-Confraternität)_
 ### sonstige Gebäude und Räume
 1. [Evangelische Kapelle im Landesgericht](https://github.com/rztt/Sakralraeume/wiki/Evangelische-Kapelle-im-Landesgericht)
