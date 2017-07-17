@@ -21,7 +21,7 @@
 1. ev. Kapelle im Landesgericht
 1. Jüdischer Gebetsraum im Landesgericht 	Landesgerichtsstr. 11 	
 1. Moschee im Landesgericht 	Landesgerichtsstr. 11 	
-1. ehemaliger Hinrichtungsraum im Landesgericht für Strafsachen Wien 	
+1. [ehemaliger Hinrichtungsraum](https://github.com/rztt/Sakralraeume/wiki/Weiheraum) im Landesgericht für Strafsachen Wien 	
 1. _[Andachtsraum im St. Anna Kinderspital](https://github.com/rztt/Sakralraeume/wiki/Andachtsraum-im-St.Anna)_
 1. _[Andachtsraum in der Confraternität](https://github.com/rztt/Sakralraeume/wiki/Andachtsraum-Confraternität)_
 
