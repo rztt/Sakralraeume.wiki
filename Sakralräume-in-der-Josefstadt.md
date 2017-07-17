@@ -30,7 +30,7 @@
 ### r.k. Gebäude und Räume
 1. [Pfarrkirche St. Franziskus Seraphicus](Pfarrkirche-St.Franziskus-Seraphicus)
 1. [Marienkapelle](Marienkapelle) (in der Pfarrkirche) 	
-1. Poliz. Anhaltelager – Hernalser Gürtel 6-8 	Weihestätte, Forsthuber
+1. [Polizeiliches Anhaltelager](Polizeiliches-Anhaltelager)
 1. Elisabethheim , Blindengasse 44 	
 1. Kapelle Unbeflecktes Herz Mariä (Bennogasse 21) 	
 1. Hauskapelle der Claretiner (5. Stock) 	
