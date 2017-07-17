@@ -25,7 +25,7 @@
 1. _[Andachtsraum im St. Anna Kinderspital](Andachtsraum-im-St.Anna)_
 1. _[Andachtsraum in der Confraternität](Andachtsraum-Confraternität)_
 
-## Pfarre Breitenfeld
+## Pfarre Breitenfeld (Anteil im 8. Bezirk)
 ### r.k. Gebäude und Räume
 1. [Pfarrkirche St. Franziskus Seraphicus](Pfarrkirche-St.Franziskus-Seraphicus)
 1. [Marienkapelle](Marienkapelle) (in der Pfarrkirche) 	
