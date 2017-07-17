@@ -1,23 +1,22 @@
 # Welcome to the Sakralräume Wiki!
 ## Pfarre Alservorstadt
 ### r.k. Gebäude und Räume
-1. [Pfarrkirche Allerheiligste Dreifaltigkeit](https://github.com/rztt/Sakralraeume/wiki/Pfarrkirche-Allerheiligste-Dreifaltigkeit)
 1. [Pfarrkirche Allerheiligste Dreifaltigkeit](Pfarrkirche-Allerheiligste-Dreifaltigkeit)
-1. [Antoniuskapelle](../AV-Antoniuskapelle) (bei der Pfarrkirche)
-1. [Krypta unter der Kirche](../AV-Krypta)
-1. [Hauskapelle des Minoritenkonvents](../Kapelle-im-Minoritenkonvent)
-1. [P. Kolbe Kapelle](https://github.com/rztt/Sakralraeume/wiki/P.-Kolbe-Kapelle)
-1. _[Kapelle des Antoniusseminars](../Kapelle-des-Antoniusseminars-historisch) (historisch)_
-1. [Kapelle des Antoniusseminars](../Kapelle-des-Antoniusseminars-aktuell) (aktuell)
-1. [Kapelle der Preshitharam Missionsschwestern](../Preshitharam-Missionsschwestern)
-1. [Styler Missionsschwestern (SspS)](../Styler-Missionsschwestern)
-1. [Schwestern Jesu (SSJ)](../Schwestern-Jesu) 	
-1. [Kapelle im Landesgericht](../Kapelle-im-Landesgericht)
-1. _[Kapelle im Inquisitenspital](../Kapelle-im-Inquisitenspital)_
-1. _[Privatkapelle, Alserstrasse 7](../Privatkapelle-Alserstrasse-7)_
-1. _[Kapelle im St. Anna Kinderspital](../Kapelle-im-St.Anna)_
-1. _[Kapelle im Studentenheim Korotan](../Kapelle-Kortan)_
-1. _[Kapelle in der Confraternität]../Kapelle-Confraternität)_
+1. [Antoniuskapelle](AV-Antoniuskapelle) (bei der Pfarrkirche)
+1. [Krypta unter der Kirche](AV-Krypta)
+1. [Hauskapelle des Minoritenkonvents](Kapelle-im-Minoritenkonvent)
+1. [P. Kolbe Kapelle](P.-Kolbe-Kapelle)
+1. _[Kapelle des Antoniusseminars](Kapelle-des-Antoniusseminars-historisch) (historisch)_
+1. [Kapelle des Antoniusseminars](Kapelle-des-Antoniusseminars-aktuell) (aktuell)
+1. [Kapelle der Preshitharam Missionsschwestern]Preshitharam-Missionsschwestern)
+1. [Styler Missionsschwestern (SspS)](Styler-Missionsschwestern)
+1. [Schwestern Jesu (SSJ)](Schwestern-Jesu) 	
+1. [Kapelle im Landesgericht](Kapelle-im-Landesgericht)
+1. _[Kapelle im Inquisitenspital](Kapelle-im-Inquisitenspital)_
+1. _[Privatkapelle, Alserstrasse 7](Privatkapelle-Alserstrasse-7)_
+1. _[Kapelle im St. Anna Kinderspital](Kapelle-im-St.Anna)_
+1. _[Kapelle im Studentenheim Korotan](/Kapelle-Kortan)_
+1. _[Kapelle in der Confraternität](Kapelle-Confraternität)_
 ### sonstige Gebäude und Räume
 1. [Evangelische Kapelle im Landesgericht](https://github.com/rztt/Sakralraeume/wiki/Evangelische-Kapelle-im-Landesgericht)
 1. [Jüdischer Gebetsraum im Landesgericht](https://github.com/rztt/Sakralraeume/wiki/Jüdischer-Gebetsraum-im-Landesgericht)
