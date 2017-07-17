@@ -18,9 +18,9 @@
 1. _[Kapelle im Studentenheim Korotan](https://github.com/rztt/Sakralraeume/wiki/Kapelle-Kortan)_
 1. _[Kapelle in der Confraternität](https://github.com/rztt/Sakralraeume/wiki/Kapelle-Confraternität)_
 ### sonstige Gebäude und Räume
-1. ev. Kapelle im Landesgericht
-1. Jüdischer Gebetsraum im Landesgericht 	Landesgerichtsstr. 11 	
-1. Moschee im Landesgericht 	Landesgerichtsstr. 11 	
+1. [Evangelische Kapelle im Landesgericht](https://github.com/rztt/Sakralraeume/wiki/Evangelische-Kapelle-im-Landesgericht)
+1. [Jüdischer Gebetsraum im Landesgericht](https://github.com/rztt/Sakralraeume/wiki/Jüdischer-Gebetsraum-im-Landesgericht)
+1. [Moschee im Landesgericht](https://github.com/rztt/Sakralraeume/wiki/Moschee-im-Landesgericht)
 1. [ehemaliger Hinrichtungsraum](https://github.com/rztt/Sakralraeume/wiki/Weiheraum) im Landesgericht für Strafsachen Wien 	
 1. _[Andachtsraum im St. Anna Kinderspital](https://github.com/rztt/Sakralraeume/wiki/Andachtsraum-im-St.Anna)_
 1. _[Andachtsraum in der Confraternität](https://github.com/rztt/Sakralraeume/wiki/Andachtsraum-Confraternität)_
