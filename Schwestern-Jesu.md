@@ -1,6 +1,7 @@
 **Adresse:** Alserstraße 17
 
 **Bilder:**
-* [Tabernakel](http://www.diakon.at/Sakralbauten/Seminarkapelle-historisch.jpg) mit Schwestern und P. Nicholas
+* [Tabernakel](https://www.facebook.com/AV.BF.MT/photos/a.1008622639186275.1073741830.988684477846758/1009746102407262/?type=3&theater) mit Schwestern und P. Nicholas
 
 **Norbert Lindner:**
+kein Text
