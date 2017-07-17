@@ -22,8 +22,9 @@
 1. [Jüdischer Gebetsraum im Landesgericht](Jüdischer-Gebetsraum-im-Landesgericht)
 1. [Moschee im Landesgericht](Moschee-im-Landesgericht)
 1. [ehemaliger Hinrichtungsraum](Weiheraum) im Landesgericht für Strafsachen Wien 	
-1. _[Andachtsraum im St. Anna Kinderspital](Andachtsraum-im-St.Anna)_
-1. _[Andachtsraum in der Confraternität](Andachtsraum-Confraternität)_
+1. [Andachtsraum im St. Anna Kinderspital](Andachtsraum-im-St.Anna)
+1. [Andachtsraum in der Confraternität](Andachtsraum-Confraternität)
+1. [Orthodoxe Hauskapelle](Orthodoxe-Hauskapelle)
 
 ## Pfarre Breitenfeld (Anteil im 8. Bezirk)
 ### r.k. Gebäude und Räume
