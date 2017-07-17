@@ -1,7 +1,10 @@
 **Adresse:** Bennogasse 21, Erdgeschoß
 
 **Bilder:**
-* 
+* [Hauseingang](https://www.facebook.com/AV.BF.MT/photos/a.991593417555864.1073741829.988684477846758/993200207395185/?type=3&theater)
+* [Innenansicht](https://www.facebook.com/AV.BF.MT/photos/a.991593417555864.1073741829.988684477846758/993200214061851/?type=3&theater)
+* [Innenansicht](https://www.facebook.com/AV.BF.MT/photos/a.991593417555864.1073741829.988684477846758/993200197395186/?type=3&theater)
+* [Innenansicht](https://www.facebook.com/AV.BF.MT/photos/a.991593417555864.1073741829.988684477846758/993200247395181/?type=3&theater) Detail: Tabernakel und Urne von P. Josef Cascales
 
 **Norbert Lindner:**
 Diese Kapelle wurde von der Gemeinschaft der Königin der Apostel gegründet. Die
