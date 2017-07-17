@@ -1,7 +1,7 @@
 **Adresse:**  Skodagasse 32
 
 **Bilder:**
-* 
+* [Außenansicht](http://www.diakon.at/Sakralbauten/000.jpg)
 
 **Norbert Lindner:**
 Die dem Krankenhaus angeschlossene Kapelle hatte den enormen Vorteil, von der Straße
