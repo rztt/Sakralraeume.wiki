@@ -8,4 +8,4 @@ Früher war es einmal ein Altersheim, später wurde es für Obdachlose Auslände
 Jetzt ist die Kapelle ein Abstellraum.
 
 **Gerhard Schmitt:**
-Das Karawanhaus - von außen ganz unscheinbar - ist doch seit Jahrzehnten Heimat für viele Bedürftige.
+Das Karawanhaus (früher Juca Haus) - von außen ganz unscheinbar - ist doch seit Jahrzehnten Heimat für viele Bedürftige.
