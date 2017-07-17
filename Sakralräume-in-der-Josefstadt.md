@@ -16,12 +16,14 @@
 1. _[Privatkapelle, Alserstrasse 7](https://github.com/rztt/Sakralraeume/wiki/Privatkapelle-Alserstrasse-7)_
 1. _[Kapelle im St. Anna Kinderspital](https://github.com/rztt/Sakralraeume/wiki/Kapelle-im-St.Anna)_
 1. _[Kapelle im Studentenheim Korotan](https://github.com/rztt/Sakralraeume/wiki/Kapelle-Kortan)_
+1. _[Kapelle in der Confraternität](https://github.com/rztt/Sakralraeume/wiki/Kapelle-Confraternität)_
 ### sonstige Gebäude und Räume
 1. ev. Kapelle im Landesgericht
 1. Jüdischer Gebetsraum im Landesgericht 	Landesgerichtsstr. 11 	
 1. Moschee im Landesgericht 	Landesgerichtsstr. 11 	
 1. ehemaliger Hinrichtungsraum im Landesgericht für Strafsachen Wien 	
 1. Andachtsraum im St. Anna Kinderspital	
+1. _[Andachtsraum in der Confraternität](https://github.com/rztt/Sakralraeume/wiki/Andachtsraum-Confraternität)_
 
 ## Pfarre Breitenfeld
 ### r.k. Gebäude und Räume
