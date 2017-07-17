@@ -2,7 +2,7 @@
 ## Pfarre Alservorstadt
 ### r.k. Gebäude und Räume
 1. [Pfarrkirche Allerheiligste Dreifaltigkeit](https://github.com/rztt/Sakralraeume/wiki/Pfarrkirche-Allerheiligste-Dreifaltigkeit)
-1. [Pfarrkirche Allerheiligste Dreifaltigkeit](wiki/Pfarrkirche-Allerheiligste-Dreifaltigkeit)
+1. [Pfarrkirche Allerheiligste Dreifaltigkeit](Pfarrkirche-Allerheiligste-Dreifaltigkeit)
 1. [Antoniuskapelle](../AV-Antoniuskapelle) (bei der Pfarrkirche)
 1. [Krypta unter der Kirche](../AV-Krypta)
 1. [Hauskapelle des Minoritenkonvents](../Kapelle-im-Minoritenkonvent)
