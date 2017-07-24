@@ -1,4 +1,4 @@
-# Welcome to the Sakralräume Wiki!
+# Willkommen im Sakralräume Wiki!
 ## Pfarre Alservorstadt (Anteil im 8. Bezirk)
 ### r.k. Gebäude und Räume
 1. [Pfarrkirche Allerheiligste Dreifaltigkeit](Pfarrkirche-Allerheiligste-Dreifaltigkeit)
