@@ -58,7 +58,7 @@
 1. [Pfeilheim Kapelle](Pfeilheim-Kapelle)
 1. [Kapelle der Oblatinnen](Kapelle-der-Oblatinnen)
 1. [Anna Kapelle](Anna-Kapelle)
-1. [Friedhofskapelle der Piaristen](Friedhofskapelle-der-Piaristen)
+1. [Friedhofskapelle der Piaristen](Friedhofskapelle-der-Piaristen) auch Johannesfriedhof
 1. private [Hauskapelle der Familie Pfundner](Hauskapelle-der-Familie-Pfundner)
 1. [STUWO Strozzigasse](STUWO-Strozzigasse)
 1. [Palais Strozzi](Palais-Strozzi)
