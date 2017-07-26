@@ -61,7 +61,7 @@
 1. Stuwo, Strozzigasse 	Ing.Pertl
 1. Palais Strozzi- Hauskapelle 	BDA (Gangelmayer?)
 1. Palais Auersperg –Kapelle? 	
-1. Sanatorium Fürth Kapelle ? 	
+1. [Sanatorium Fürth](Sanatorium-Fürth) 	
 1. [Hauskapelle Neudeggergasse](Hauskapelle-Neudeggergasse)
 ### sonstige Gebäude und Räume
 1. _[Synagoge Neudeggergasse](Synagoge-Neudeggergasse)_ 
