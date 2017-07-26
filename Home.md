@@ -42,5 +42,6 @@ _[Kapelle im Inquisitenspital](Kapelle-im-Inquisitenspital)_,
 * **Skodagasse 32:** [Andachtsraum Confraternität](Andachtsraum-Confraternität), 
 _[Kapelle Confraternität](Kapelle-Confraternität)_
 * **Trautsongasse:** Gemeindesaal der Methodistnekirche [Hinweis im Wien-Wiki](https://www.wien.gv.at/wiki/index.php/Methodistenkirche_(8,_Bennogasse_11))
+* **Tulpengasse 5:** [Gemeinde Tulpengasse](Gemeinde-Tulpengasse)
 * **Uhlplatz:** [Pfarrkirche St.Franziskus Seraphicus](Pfarrkirche-St.Franziskus-Seraphicus),
 [Marienkapelle](Marienkapelle)
