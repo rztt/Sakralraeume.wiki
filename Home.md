@@ -4,5 +4,7 @@ Willkommen im Sakralräume Wiki!
 
 2. Sakralräume in der Josefstadt sortiert nach Adresse
 
-* Kinderspitalgasse 6: [Andachtsraum im St.Anna](Andachtsraum im St. Anna Kinderspital)
-*  Skodagasse 32: [Andachtsraum Confraternität](Andachtsraum Confraternität)
+* Alserstraße 17: [AV-Antoniuskapelle](AV Antoniuskapelle), [AV-Krypta](AV Krypta)
+* Josefstädterstraße 80: [Blindeninstitut](Blindeninstitut)
+* Kinderspitalgasse 6: [Andachtsraum-im-St.Anna](Andachtsraum im St. Anna Kinderspital)
+* Skodagasse 32: [Andachtsraum-Confraternität](Andachtsraum Confraternität)
