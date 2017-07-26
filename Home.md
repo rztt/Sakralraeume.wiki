@@ -41,6 +41,7 @@ _[Kapelle im Inquisitenspital](Kapelle-im-Inquisitenspital)_,
 [Weiheraum](Weiheraum)
 * **Laudongasse 56:** [Islamisches Schulungszentrum](Islamisches-Schulungszentrum)
 * **Lerchenfelder Gürtel bei Nr. 68:** _[Linienwallkapelle](Linienwallkapelle)_
+* **Neudeggergasse 10:** [Hauskapelle Neudeggergasse](Hauskapelle-Neudeggergasse)
 * **Neudeggergasse 12:** _[Synagoge Neudeggergasse](Synagoge-Neudeggergasse)_
 * **Piaristengasse 45:** [Gymnasiumkapelle](Gymnasiumkapelle)
 * **Skodagasse 32:** [Andachtsraum Confraternität](Andachtsraum-Confraternität), 
