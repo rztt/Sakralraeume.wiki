@@ -48,7 +48,8 @@ _[Kapelle im Inquisitenspital](Kapelle-im-Inquisitenspital)_,
 * **Neudeggergasse 10:** _[Hauskapelle Neudeggergasse](Hauskapelle-Neudeggergasse)_
 * **Neudeggergasse 12:** _[Synagoge Neudeggergasse](Synagoge-Neudeggergasse)_
 * **Piaristengasse 43:** [Kapelle im ehemaligen Zimmer von P. Thaler](P.Thaler-Kapelle),
-[Anbetungskapelle](Anbetungskapelle)
+[Anbetungskapelle](Anbetungskapelle),
+_[MT-Seminarkapelle](MT-Seminarkapelle)_
 * **Piaristengasse 45:** [Gymnasiumkapelle](Gymnasiumkapelle)
 * **Schmidgasse 12:** [Sanatorium Fürth](Sanatorium-Fürth)
 * **Skodagasse 32:** [Andachtsraum Confraternität](Andachtsraum-Confraternität), 
