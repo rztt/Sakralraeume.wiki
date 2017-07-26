@@ -45,7 +45,7 @@ _[Kapelle im Inquisitenspital](Kapelle-im-Inquisitenspital)_,
 [Weiheraum](Weiheraum)
 * **Laudongasse 56:** [Islamisches Schulungszentrum](Islamisches-Schulungszentrum)
 * **Lerchenfelder Gürtel bei Nr. 68:** _[Linienwallkapelle](Linienwallkapelle)_
-* **Neudeggergasse 10:** [Hauskapelle Neudeggergasse](Hauskapelle-Neudeggergasse)
+* **Neudeggergasse 10:** _[Hauskapelle Neudeggergasse](Hauskapelle-Neudeggergasse)_
 * **Neudeggergasse 12:** _[Synagoge Neudeggergasse](Synagoge-Neudeggergasse)_
 * **Piaristengasse 43:** [Kapelle im ehemaligen Zimmer von P. Thaler](P.Thaler-Kapelle)
 * **Piaristengasse 45:** [Gymnasiumkapelle](Gymnasiumkapelle)
