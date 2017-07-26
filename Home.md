@@ -4,7 +4,9 @@ Willkommen im Sakralräume Wiki!
 
 ## 2. Sakralräume in der Josefstadt sortiert nach Adresse
 
-* **Alserstraße 17:** [AV Antoniuskapelle](AV-Antoniuskapelle), [AV Krypta](AV-Krypta)
+* **Alserstraße 17:** [AV Antoniuskapelle](AV-Antoniuskapelle), [AV Krypta](AV-Krypta),
+Kapelle des Antoniusseminars ([aktuell](Kapelle-des-Antoniusseminars-aktuell),
+[historisch](Kapelle-des-Antoniusseminars-historisch))
 * **Bennogasse 15:** siehe Laudongasse 56
 * **Bennogasse 21:** [Hauskapelle der Claretiner](Hauskapelle-der-Claretiner) (5. Stock)
 * **Blindengasse 44:** [Elisabethheim](Elisabethheim)
