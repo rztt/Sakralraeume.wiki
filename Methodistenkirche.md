@@ -57,3 +57,6 @@ kleine Anlage straßenseitig zweigeschossig genutzt werden, und zwar in Verbindu
 einem gebogenen, wenn auch einsehbaren Freiraum. Die Architektur Kammels zeigt beim
 Portal Sporen von Expressionismus, insgesamt macht sie aber einen energischen Schritt in
 Richtung „Neue Sachlichkeit“.
+
+**Gerhard Schmitt:**
+Laut den Angaben im [Hinweis im Wien-Wiki](https://www.wien.gv.at/wiki/index.php/Methodistenkirche_(8,_Bennogasse_11)) sollte die Kirche noch bestehen. Auf den Web-Seiten der [Methodistenkirche](http://www.emk.at/Gemeinden) wird diese Kirche allerdings nicht angefführt.
