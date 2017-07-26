@@ -62,7 +62,7 @@
 1. Palais Strozzi- Hauskapelle 	BDA (Gangelmayer?)
 1. Palais Auersperg –Kapelle? 	
 1. Sanatorium Fürth Kapelle ? 	
-1. Neudeggergasse 10, priv. Hauskapelle 	Mag.Völkel
+1. [Hauskapelle Neudeggergasse](Hauskapelle-Neudeggergasse)
 ### sonstige Gebäude und Räume
 1. _[Synagoge Neudeggergasse](Synagoge-Neudeggergasse)_ 
 1. _[Bethaus Florianigasse](Bethaus-Florianigasse)_
