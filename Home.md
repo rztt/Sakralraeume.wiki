@@ -22,6 +22,7 @@ _[historisch](Kapelle-des-Antoniusseminars-historisch)_),
 * **Blindengasse 44:** _[Elisabethheim](Elisabethheim)_
 * **Feldgasse 9:** _[Frauenhospiz](Frauenhospiz)_
 * **Florianigasse 7:** [Kirche Jesu Christi der Heiligen der Letzten Tage](Mormonen)
+* **Florianigasse 41:** [Bethaus Florianigasse](Bethaus-Florianigasse)
 * **Florianigasse 5x:** [Orthodoxe Hauskapelle](Orthodoxe-Hauskapelle)
 * **Hernalser Gürtel 6-8:** [Polizeiliches Anhaltelager](Polizeiliches-Anhaltelager)
 * **Jodok-Fink-Platz (1?):** [Pfarrkirche Maria Treu](Pfarrkirche-Maria-Treu)
@@ -30,6 +31,7 @@ _[historisch](Kapelle-des-Antoniusseminars-historisch)_),
 * **Josefstädterstraße 105:** siehe Lerchenfelder Gürtel 68
 * **Kinderspitalgasse 6:** [Andachtsraum im St. Anna Kinderspital](Andachtsraum-im-St.Anna),
 [Kapelle im St. Anna Kinderspital](Kapelle-im-St.Anna)
+* **Lammgasse 1:** [Hindu Tempel](Hindu-Tempel)
 * **Landesgerichtsstr. 11:** [Kapelle im Landesgericht](Kapelle-im-Landesgericht),
 [Evangelische Kapelle im Landesgericht](Evangelische-Kapelle-im-Landesgericht),
 [Jüdischer Gebetsraum im Landesgericht](Jüdischer-Gebetsraum-im-Landesgericht),
