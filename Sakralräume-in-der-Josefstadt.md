@@ -62,7 +62,7 @@
 ### sonstige Gebäude und Räume
 1. [Synagoge Neudeggergasse](Synagoge-Neudeggergasse)
 1. Gemeinde Tulpengasse 	
-1. Kirche Jesu Christi der Heiligen der Letzten Tage 	Florianigase 7 (?) 	
+1. [Kirche Jesu Christi der Heiligen der Letzten Tage](Mormonen)
 ## Pfarre Altlerchenfeld (Anteil im 8. Bezirk)
 ### r.k. Gebäude und Räume
 ### sonstige Gebäude und Räume
