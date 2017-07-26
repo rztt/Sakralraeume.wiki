@@ -2,8 +2,8 @@
 
 **Bilder:**
 
-[Innenansicht](http://www.diakon.at/Sakralbauten/030.JPG)
-[Tabernakel](http://www.diakon.at/Sakralbauten/031.JPG) 
+* [Innenansicht](http://www.diakon.at/Sakralbauten/030.JPG)
+* [Tabernakel](http://www.diakon.at/Sakralbauten/031.JPG) 
 
 **Norbert Lindner:**
 Mittlerweile wurde im jetzt kleiner gewordenen Klausurbereich ein Raum zur Hauskapelle gewidmet. Diese Kapelle ist mitten im Wohnbereich der Patres.
