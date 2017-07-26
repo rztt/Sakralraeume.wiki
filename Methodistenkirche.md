@@ -59,4 +59,4 @@ Portal Sporen von Expressionismus, insgesamt macht sie aber einen energischen Sc
 Richtung „Neue Sachlichkeit“.
 
 **Gerhard Schmitt:**
-Laut den Angaben im [Hinweis im Wien-Wiki](https://www.wien.gv.at/wiki/index.php/Methodistenkirche_(8,_Bennogasse_11)) sollte die Kirche noch bestehen. Auf den Web-Seiten der [Methodistenkirche](http://www.emk.at/Gemeinden) wird diese Kirche allerdings nicht angefführt.
+Laut den Angaben im [Wien-Wiki](https://www.wien.gv.at/wiki/index.php/Methodistenkirche_(8,_Bennogasse_11)) sollte die Kirche noch bestehen. Auf den Web-Seiten der [Methodistenkirche](http://www.emk.at/Gemeinden) wird diese Kirche allerdings nicht angefführt.
