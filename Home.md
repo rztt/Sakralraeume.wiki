@@ -5,7 +5,7 @@ Willkommen im Sakralräume Wiki!
 ## 2. Sakralräume in der Josefstadt sortiert nach Adresse
 
 * **Albertgasse 48:** [Kapelle Korotan](Kapelle-Korotan)
-* **Alserstrasse 7:** [Privatkapelle](Privatkapelle-Alserstrasse-7)
+* **Alserstrasse 7:** _[Privatkapelle](Privatkapelle-Alserstrasse-7)_
 * **Alserstraße 17:** [Pfarrkirche Allerheiligste Dreifaltigkeit](Pfarrkirche-Allerheiligste-Dreifaltigkeit),
 [AV Antoniuskapelle](AV-Antoniuskapelle), [AV Krypta](AV-Krypta),
 [Kapelle im Minoritenkonvent](Kapelle-im-Minoritenkonvent),
