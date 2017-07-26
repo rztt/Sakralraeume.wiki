@@ -1,4 +1,4 @@
-**Adresse:** Alserstraße 19
+**Adresse:** Alser Straße 19
 
 **Bilder:**
 * [Tabernakel und Kreuz](http://www.diakon.at/Sakralbauten/Kapelle_Preshitharam_Missionsschwestern.jpg)
