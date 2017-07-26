@@ -53,3 +53,7 @@ _[Kapelle Confraternität](Kapelle-Confraternität)_
 * **Tulpengasse 5:** [Gemeinde Tulpengasse](Gemeinde-Tulpengasse)
 * **Uhlplatz:** [Pfarrkirche St.Franziskus Seraphicus](Pfarrkirche-St.Franziskus-Seraphicus),
 [Marienkapelle](Marienkapelle)
+
+## 1. Konventionen
+1. Die Schreibweise der Straßennamen folgt der Schreibweise im [Online Stadtpan](https://www.wien.gv.at/stadtplan/)
+1. Kursiv (italic) geschriebene Einträge in den Listen bedeuten, dass der Jeweilige sakralraum entweder nicht mehr existiert (abgerissen wurde) oder derzeit nur profan verwendet wird.
