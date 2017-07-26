@@ -5,10 +5,16 @@ Willkommen im Sakralräume Wiki!
 ## 2. Sakralräume in der Josefstadt sortiert nach Adresse
 
 * **Albertgasse 48:** [Kapelle Korotan](Kapelle-Korotan)
-* **Alserstraße 17:** [AV Antoniuskapelle](AV-Antoniuskapelle), [AV Krypta](AV-Krypta),
+* **Alserstrasse 7:** [Privatkapelle](Privatkapelle Alserstrasse 7)
+* **Alserstraße 17:** [Pfarrkirche Allerheiligste Dreifaltigkeit](Pfarrkirche-Allerheiligste-Dreifaltigkeit),
+[AV Antoniuskapelle](AV-Antoniuskapelle), [AV Krypta](AV-Krypta),
 [Kapelle im Minoritenkonvent](Kapelle-im-Minoritenkonvent),
 Kapelle des Antoniusseminars ([aktuell](Kapelle-des-Antoniusseminars-aktuell),
-_[historisch](Kapelle-des-Antoniusseminars-historisch)_)
+_[historisch](Kapelle-des-Antoniusseminars-historisch)_),
+[P. Kolbe Kapelle](P.-Kolbe-Kapelle),
+[Schwestern Jesu](Schwestern-Jesu),
+[Styler Missionsschwestern](Styler-Missionsschwestern)
+* **Alserstraße 19:** [Preshitharam Missionsschwestern](Preshitharam-Missionsschwestern)
 * **Bennogasse 11:** [Methodistenkirche](Methodistenkirche)
 * **Bennogasse 15:** siehe Laudongasse 56
 * **Bennogasse 21:** [Hauskapelle der Claretiner](Hauskapelle-der-Claretiner) (5. Stock),
@@ -16,6 +22,8 @@ _[historisch](Kapelle-des-Antoniusseminars-historisch)_)
 * **Blindengasse 44:** _[Elisabethheim](Elisabethheim)_
 * **Feldgasse 9:** _[Frauenhospiz](Frauenhospiz)_
 * **Florianigasse 5x:** [Orthodoxe Hauskapelle](Orthodoxe-Hauskapelle)
+* **Hernalser Gürtel 6-8:** [Polizeiliches Anhaltelager](Polizeiliches-Anhaltelager)
+* **Jodok-Fink-Platz (1?):** [Pfarrkirche Maria Treu](Pfarrkirche-Maria-Treu)
 * **Josefstädterstraße 5x:** _[Hauskapelle der Familie Pfundner](Hauskapelle-der-Familie-Pfundner)_
 * **Josefstädterstraße 80:** _[Blindeninstitut](Blindeninstitut)_
 * **Josefstädterstraße 105:** siehe Lerchenfelder Gürtel 68
@@ -25,10 +33,13 @@ _[historisch](Kapelle-des-Antoniusseminars-historisch)_)
 [Evangelische Kapelle im Landesgericht](Evangelische-Kapelle-im-Landesgericht),
 [Jüdischer Gebetsraum im Landesgericht](Jüdischer-Gebetsraum-im-Landesgericht),
 [Moschee im Landesgericht](Moschee-im-Landesgericht) (im Keller)
-_[Kapelle im Inquisitenspital](Kapelle-im-Inquisitenspital)_
+_[Kapelle im Inquisitenspital](Kapelle-im-Inquisitenspital)_,
+[Weiheraum](Weiheraum)
 * **Laudongasse 56:** [Islamisches Schulungszentrum](Islamisches-Schulungszentrum)
 * **Lerchenfelder Gürtel bei Nr. 68:** _[Linienwallkapelle](Linienwallkapelle)_
+* **Neudeggergasse 12:** _[Synagoge Neudeggergasse](Synagoge-Neudeggergasse)_
 * **Skodagasse 32:** [Andachtsraum Confraternität](Andachtsraum-Confraternität), 
 _[Kapelle Confraternität](Kapelle-Confraternität)_
 * **Trautsongasse:** Gemeindesaal der Methodistnekirche [Hinweis im Wien-Wiki][https://www.wien.gv.at/wiki/index.php/Methodistenkirche_(8,_Bennogasse_11)]
-* **Uhlplatz (2?):** [Marienkapelle](Marienkapelle)
+* **Uhlplatz (2?):** [Pfarrkirche St.Franziskus Seraphicus](),Pfarrkirche-St.Franziskus-Seraphicus
+[Marienkapelle](Marienkapelle)
