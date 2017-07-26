@@ -17,6 +17,7 @@
 1. _[Kapelle im St. Anna Kinderspital](Kapelle-im-St.Anna)_
 1. _[Kapelle im Studentenheim Korotan](Kapelle-Korotan)_
 1. _[Kapelle in der Confraternität](Kapelle-Confraternität)_
+1. _[Kapelle im Mädchenpensionat](Kapelle-im-Mädchenpensionat)_
 ### sonstige Gebäude und Räume
 1. [Evangelische Kapelle im Landesgericht](Evangelische-Kapelle-im-Landesgericht)
 1. [Jüdischer Gebetsraum im Landesgericht](Jüdischer-Gebetsraum-im-Landesgericht)
