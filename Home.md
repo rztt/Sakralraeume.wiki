@@ -54,7 +54,7 @@ _[Kapelle im Inquisitenspital](Kapelle-im-Inquisitenspital)_,
 _[MT-Seminarkapelle](MT-Seminarkapelle)_
 * **Piaristengasse 45:** [Gymnasiumkapelle](Gymnasiumkapelle)
 * **Schmidgasse 12:** [Sanatorium Fürth](Sanatorium-Fürth)
-* **Schönborngasse 14:**  [Kapelle der Oblatinnen](Kapelle-der-Oblatinnen)
+* **Schönborngasse 14:** [Kapelle der Oblatinnen](Kapelle-der-Oblatinnen)
 * **Skodagasse 32:** [Andachtsraum Confraternität](Andachtsraum-Confraternität), 
 _[Kapelle Confraternität](Kapelle-Confraternität)_
 * **Strozzigasse 6-8:** [STUWO Strozzigasse](STUWO-Strozzigasse)
