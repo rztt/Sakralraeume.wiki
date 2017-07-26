@@ -21,7 +21,7 @@ _[historisch](Kapelle-des-Antoniusseminars-historisch)_),
 [Kapelle Unbeflecktes Herz Mariä](Kapelle-Unbeflecktes-Herz-Mariae) (Erdgeschoß)
 * **Blindengasse 44:** _[Elisabethheim](Elisabethheim)_
 * **Feldgasse 9:** _[Frauenhospiz](Frauenhospiz)_
-* **Florianigasse 7:** [Mormonen](Mormonen)
+* **Florianigasse 7:** [Kirche Jesu Christi der Heiligen der Letzten Tage](Mormonen)
 * **Florianigasse 5x:** [Orthodoxe Hauskapelle](Orthodoxe-Hauskapelle)
 * **Hernalser Gürtel 6-8:** [Polizeiliches Anhaltelager](Polizeiliches-Anhaltelager)
 * **Jodok-Fink-Platz (1?):** [Pfarrkirche Maria Treu](Pfarrkirche-Maria-Treu)
