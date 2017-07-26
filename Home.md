@@ -9,11 +9,13 @@ Willkommen im Sakralräume Wiki!
 [Kapelle im Minoritenkonvent](Kapelle-im-Minoritenkonvent),
 Kapelle des Antoniusseminars ([aktuell](Kapelle-des-Antoniusseminars-aktuell),
 _[historisch](Kapelle-des-Antoniusseminars-historisch)_)
+* **Bennogasse 11:** [Methodistenkirche](Methodistenkirche)
 * **Bennogasse 15:** siehe Laudongasse 56
 * **Bennogasse 21:** [Hauskapelle der Claretiner](Hauskapelle-der-Claretiner) (5. Stock),
 [Kapelle Unbeflecktes Herz Mariä](Kapelle-Unbeflecktes-Herz-Mariae) (Erdgeschoß)
-* **Blindengasse 44:** [Elisabethheim](Elisabethheim)
+* **Blindengasse 44:** _[Elisabethheim](Elisabethheim)_
 * **Feldgasse 9:** _[Frauenhospiz](Frauenhospiz)_
+* **Florianigasse 5x:** [Orthodoxe Hauskapelle](Orthodoxe-Hauskapelle)
 * **Josefstädterstraße 5x:** _[Hauskapelle der Familie Pfundner](Hauskapelle-der-Familie-Pfundner)_
 * **Josefstädterstraße 80:** _[Blindeninstitut](Blindeninstitut)_
 * **Josefstädterstraße 105:** siehe Lerchenfelder Gürtel 68
@@ -22,8 +24,11 @@ _[historisch](Kapelle-des-Antoniusseminars-historisch)_)
 * **Landesgerichtsstr. 11:** [Kapelle im Landesgericht](Kapelle-im-Landesgericht),
 [Evangelische Kapelle im Landesgericht](Evangelische-Kapelle-im-Landesgericht),
 [Jüdischer Gebetsraum im Landesgericht](Jüdischer-Gebetsraum-im-Landesgericht),
+[Moschee im Landesgericht](Moschee-im-Landesgericht) (im Keller)
 _[Kapelle im Inquisitenspital](Kapelle-im-Inquisitenspital)_
 * **Laudongasse 56:** [Islamisches Schulungszentrum](Islamisches-Schulungszentrum)
 * **Lerchenfelder Gürtel bei Nr. 68:** _[Linienwallkapelle](Linienwallkapelle)_
 * **Skodagasse 32:** [Andachtsraum Confraternität](Andachtsraum-Confraternität), 
 _[Kapelle Confraternität](Kapelle-Confraternität)_
+* **Trautsongasse:** Gemeindesaal der Methodistnekirche [Hinweis im Wien-Wiki][https://www.wien.gv.at/wiki/index.php/Methodistenkirche_(8,_Bennogasse_11)]
+* **Uhlplatz (2?):** [Marienkapelle](Marienkapelle)
