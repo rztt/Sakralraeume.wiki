@@ -4,4 +4,5 @@ Willkommen im Sakralräume Wiki!
 
 2. Sakralräume in der Josefstadt sortiert nach Adresse
 
-*  Skodagasse 32: [Andachtsraum Confraternität]
+* Kinderspitalgasse 6: [Andachtsraum im St.Anna](Andachtsraum im St. Anna Kinderspital)
+*  Skodagasse 32: [Andachtsraum Confraternität](Andachtsraum Confraternität)
