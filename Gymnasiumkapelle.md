@@ -18,5 +18,5 @@ Durch den früheren Eingang ins Gymnasium gelangt man zur Hauskapelle des Löwen
 Es ist zwar noch immer das Wort „Gymnasium“ über dem Eingang zu lesen. D ist aber etwas weiter im Westen etwa in der Ecke des Platzes.
 
 **Gerhard Schmitt:**
-Neugestaltung bei der Renovierung des Gymnasiums (so irgendwann um 1990 - Wilfried Klimpfinger fragen) und dann (ab) 2015 durch Pfarrer P. Miroslav (Mirek) Baranski.
+Neugestaltung bei der Renovierung des Gymnasiums (lt. Wilfried Klimpfinger 1992/94) und dann (ab) 2015 durch Pfarrer P. Miroslav (Mirek) Baranski.
 
