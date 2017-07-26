@@ -52,7 +52,7 @@
 1. [Taufkapelle](Taufkapelle) (hinter der Sakristei) 	
 1. [MT Antoniuskapelle](MT-Antoniuskapelle) (in der Pfarrkirche)
 1. [Kapelle im ehemaligen Zimmer von P. Thaler](P.Thaler-Kapelle) 	
-1. Anbetungskapelle (neben der Pfarrkanzlei, ehem. Pfarrerbüro) 	
+1. [Anbetungskapelle](Anbetungskapelle) (neben der Pfarrkanzlei, ehem. Pfarrerbüro) 	
 1. [Gymnasiumkapelle](Gymnasiumkapelle) (Kapelle des Löwenburg’schen Konvikt)
 1. Pfeilheim Kapelle – Pfeilgasse 6 	Hacker
 1. Kapelle der Oblatinnen, Schönborngasse 14 	Hacker
