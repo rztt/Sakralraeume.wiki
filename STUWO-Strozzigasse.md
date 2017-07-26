@@ -1,4 +1,4 @@
-e 	Ing. Bertl bertl@stuwo.at
+Kontakt: Ing. Bertl bertl@stuwo.at
 
 **Adresse:** Strozzigasse 6-8
 
