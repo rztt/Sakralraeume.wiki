@@ -55,8 +55,8 @@
 1. [Kapelle im ehemaligen Zimmer von P. Thaler](P.Thaler-Kapelle) 	
 1. [Anbetungskapelle](Anbetungskapelle) (neben der Pfarrkanzlei, ehem. Pfarrerbüro) 	
 1. [Gymnasiumkapelle](Gymnasiumkapelle) (Kapelle des Löwenburg’schen Konvikt)
-1. Pfeilheim Kapelle – Pfeilgasse 6 	Hacker
-1. Kapelle der Oblatinnen, Schönborngasse 14 	Hacker
+1. [Pfeilheim Kapelle](Pfeilheim-Kapelle)
+1. [Kapelle der Oblatinnen](Kapelle-der-Oblatinnen), Schönborngasse 14 	Hacker
 1. Anna Kapelle (Alserkaserne? Reiterkaserne?) 	
 1. Friedhofskapelle d.Piaristen 	E.F. heraussuchen, Biba
 1. private [Hauskapelle der Familie Pfundner](Hauskapelle-der-Familie-Pfundner)
