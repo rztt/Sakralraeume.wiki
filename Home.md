@@ -15,7 +15,7 @@ _[historisch](Kapelle-des-Antoniusseminars-historisch)_),
 [Schwestern Jesu](Schwestern-Jesu),
 [Styler Missionsschwestern](Styler-Missionsschwestern)
 * **Alser Straße 19:** [Preshitharam Missionsschwestern](Preshitharam-Missionsschwestern),
-[Kapelle im Mädchenpensionat](Kapelle-im-Mädchenpensionat)
+_[Kapelle im Mädchenpensionat](Kapelle-im-Mädchenpensionat)_
 * **Bennogasse 11:** [Methodistenkirche](Methodistenkirche)
 * **Bennogasse 15:** siehe Laudongasse 56
 * **Bennogasse 21:** [Hauskapelle der Claretiner](Hauskapelle-der-Claretiner) (5. Stock),
