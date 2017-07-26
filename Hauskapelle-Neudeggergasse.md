@@ -4,5 +4,5 @@
 
 **Bilder:**
 
-* [Bild der Kapelle](weihnachten 2016.jpeg) zu Weihnachtwn 2016 (c) Mag. Eva Völkel 
+* [Bild der Kapelle](weihnachten-2016.jpeg) zu Weihnachtwn 2016 (c) Mag. Eva Völkel 
 
