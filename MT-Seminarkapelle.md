@@ -11,4 +11,4 @@ Zu einer christlichen Gottesdienststätte gehört auch ein Tabernakel mit ewigem
 
 
 **Gerhard Schmitt:**
-Diese Kapelle wurde wurde bis zur Einweihung der [Kapelle im ehemaligen Zimmer von P. Thaler](P.Thaler-Kapelle) von den Seminaristen des Piaristen-Ordens verwendet.
+Diese Kapelle wurde bis zur Einweihung der [Kapelle im ehemaligen Zimmer von P. Thaler](P.Thaler-Kapelle) von den Seminaristen des Piaristen-Ordens verwendet.
