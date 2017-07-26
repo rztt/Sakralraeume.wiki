@@ -51,7 +51,7 @@
 1. [Schmerzenskapelle](Schmerzenskapelle) (in der Pfarrkirche)
 1. [Taufkapelle](Taufkapelle) (hinter der Sakristei) 	
 1. [MT Antoniuskapelle](MT-Antoniuskapelle) (in der Pfarrkirche)
-1. Kapelle im ehemaligen Zimmer von P. Thaler 	
+1. [Kapelle im ehemaligen Zimmer von P. Thaler](P.Thaler-Kapelle) 	
 1. Anbetungskapelle (neben der Pfarrkanzlei, ehem. Pfarrerbüro) 	
 1. [Gymnasiumkapelle](Gymnasiumkapelle) (Kapelle des Löwenburg’schen Konvikt)
 1. Pfeilheim Kapelle – Pfeilgasse 6 	Hacker
