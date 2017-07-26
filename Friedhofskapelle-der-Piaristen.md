@@ -2,9 +2,11 @@
 
 **Adressen:**Josefstädter Straße 60 – 64
 
+**Bilder:**
+* [Lageplan](http://www.diakon.at/Sakralbauten/Johannesfriedhof.jpg)
+
 **Links:**
-* [Rundgang 8. Bezirk
- Teil 2](http://www.viennatouristguide.at/Bezirke/Josefstadt/tour2_josefstadt_abraham.PDF)
+* [Rundgang 8. Bezirk Teil 2](http://www.viennatouristguide.at/Bezirke/Josefstadt/tour2_josefstadt_abraham.PDF)
 
 Zitat: "Es wurde auch notwendig, einen Friedhof für die Josefstadt anzulegen, die Piaristen 
 erwarben dafür den Grund zwischen Josefstädterstraße, Bennogasse, Florianigasse und Blindengasse. 
