@@ -44,6 +44,7 @@ _[Kapelle im Inquisitenspital](Kapelle-im-Inquisitenspital)_,
 * **Neudeggergasse 10:** [Hauskapelle Neudeggergasse](Hauskapelle-Neudeggergasse)
 * **Neudeggergasse 12:** _[Synagoge Neudeggergasse](Synagoge-Neudeggergasse)_
 * **Piaristengasse 45:** [Gymnasiumkapelle](Gymnasiumkapelle)
+* **Schmidgasse 12:** [Sanatorium Fürth](Sanatorium-Fürth)
 * **Skodagasse 32:** [Andachtsraum Confraternität](Andachtsraum-Confraternität), 
 _[Kapelle Confraternität](Kapelle-Confraternität)_
 * **Trautsongasse:** Gemeindesaal der Methodistnekirche [Hinweis im Wien-Wiki](https://www.wien.gv.at/wiki/index.php/Methodistenkirche_(8,_Bennogasse_11))
