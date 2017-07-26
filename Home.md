@@ -5,7 +5,7 @@ Willkommen im Sakralräume Wiki!
 ## 2. Sakralräume in der Josefstadt sortiert nach Adresse
 
 * **Albertgasse 48:** [Kapelle Korotan](Kapelle-Korotan)
-* **Alserstrasse 7:** [Privatkapelle](Privatkapelle Alserstrasse 7)
+* **Alserstrasse 7:** [Privatkapelle](Privatkapelle-Alserstrasse-7)
 * **Alserstraße 17:** [Pfarrkirche Allerheiligste Dreifaltigkeit](Pfarrkirche-Allerheiligste-Dreifaltigkeit),
 [AV Antoniuskapelle](AV-Antoniuskapelle), [AV Krypta](AV-Krypta),
 [Kapelle im Minoritenkonvent](Kapelle-im-Minoritenkonvent),
@@ -32,7 +32,7 @@ _[historisch](Kapelle-des-Antoniusseminars-historisch)_),
 * **Landesgerichtsstr. 11:** [Kapelle im Landesgericht](Kapelle-im-Landesgericht),
 [Evangelische Kapelle im Landesgericht](Evangelische-Kapelle-im-Landesgericht),
 [Jüdischer Gebetsraum im Landesgericht](Jüdischer-Gebetsraum-im-Landesgericht),
-[Moschee im Landesgericht](Moschee-im-Landesgericht) (im Keller)
+[Moschee im Landesgericht](Moschee-im-Landesgericht) (im Keller), 
 _[Kapelle im Inquisitenspital](Kapelle-im-Inquisitenspital)_,
 [Weiheraum](Weiheraum)
 * **Laudongasse 56:** [Islamisches Schulungszentrum](Islamisches-Schulungszentrum)
@@ -41,5 +41,5 @@ _[Kapelle im Inquisitenspital](Kapelle-im-Inquisitenspital)_,
 * **Skodagasse 32:** [Andachtsraum Confraternität](Andachtsraum-Confraternität), 
 _[Kapelle Confraternität](Kapelle-Confraternität)_
 * **Trautsongasse:** Gemeindesaal der Methodistnekirche [Hinweis im Wien-Wiki][https://www.wien.gv.at/wiki/index.php/Methodistenkirche_(8,_Bennogasse_11)]
-* **Uhlplatz (2?):** [Pfarrkirche St.Franziskus Seraphicus](),Pfarrkirche-St.Franziskus-Seraphicus
+* **Uhlplatz (2?):** [Pfarrkirche St.Franziskus Seraphicus](Pfarrkirche-St.Franziskus-Seraphicus),
 [Marienkapelle](Marienkapelle)
