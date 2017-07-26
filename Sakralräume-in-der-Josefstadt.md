@@ -60,7 +60,8 @@
 1. Sanatorium Fürth Kapelle ? 	
 1. Neudeggergasse 10, priv. Hauskapelle 	Mag.Völkel
 ### sonstige Gebäude und Räume
-1. [Synagoge Neudeggergasse](Synagoge-Neudeggergasse)
+_1. [Synagoge Neudeggergasse](Synagoge-Neudeggergasse)_
+_1. [Bethaus Florianigasse](Bethaus-Florianigasse)_
 1. [Gemeinde Tulpengasse](Gemeinde-Tulpengasse) 	
 1. [Kirche Jesu Christi der Heiligen der Letzten Tage](Mormonen)
 ## Pfarre Altlerchenfeld (Anteil im 8. Bezirk)
