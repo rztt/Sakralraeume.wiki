@@ -1,4 +1,4 @@
-**Adresse:**
+**Adresse:** Jodok-Fink-Platz 1
 
 **Norbrtz Lindner:**
 In der Piaristenkirche sind im Altarraum zwei Oratorien. [...]
