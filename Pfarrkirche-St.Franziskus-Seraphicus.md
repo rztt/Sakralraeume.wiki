@@ -1,5 +1,8 @@
 **Adresse:** Uhlplatz
 
+**Gerhard Schmitt:**
+Laut dem [Stattplan von Wien](https://www.wien.gv.at/stadtplan/) ist für die Kirche keine Hausnummer am Uhlplatz vergeben/reserviert. Die Pfarrkanzlei ist über die Adresse Florianigasse 70 erreichbar.
+
 **Bilder:**
 * [Außenansicht](https://www.facebook.com/AV.BF.MT/photos/a.991593417555864.1073741829.988684477846758/1002312029817336/?type=3&theater) (c) Gerhard Schmitt ?
 * [Außenansicht](https://www.facebook.com/AV.BF.MT/photos/a.991593417555864.1073741829.988684477846758/1002312009817338/?type=3&theater) aus der Florianigasse 
