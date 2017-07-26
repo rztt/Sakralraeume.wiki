@@ -61,5 +61,5 @@ _[Kapelle Confraternität](Kapelle-Confraternität)_
 `Spaziergang durch die Josefstadt`
 `Gottesdienststätten im Bezirk Josefstadt und in der Vorstadt Alservorstadt`
 `Von Norbert Linder`
-Dort wird auch auf ein Copyright © Sutton Verlag, 2012-04-30, www.suttonverlag.at verwiesen. Am angegebenen Link gibt es aber keinen eintrag dieses Büchleins.
+Dort wird auch auf ein Copyright © Sutton Verlag, 2012-04-30, www.suttonverlag.at verwiesen. Am angegebenen Link gibt es aber keinen Eintrag dieses Büchleins.
 1. An einer Erfassung des Copyrights der Bilder wird noch gearbeitet.
