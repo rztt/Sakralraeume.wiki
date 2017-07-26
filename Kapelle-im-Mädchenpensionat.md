@@ -7,4 +7,4 @@ Eine Legende besagt, dass der vordere Zubau gebaut wurde, um den Soldaten in der
 Am 21. Jänner 1841 fand schließlich die feierliche Eröffnung und die Einweihung des Hauskapelle statt.
 1853 wurde die Schule durch einen Vordertrakt erweitert. Im Zuge dieses Umbaues wurde auch die Hauskapelle aufgelassen und in Offizierswohnungen umgebaut. Dieser Vordertrakt wurde aber 1877/78 wieder niedergerissen und durch den heute bekannten Bau ersetzt.
 
-Das [Mädchenpensionat](Palais-Strozzi) ist von der Alser-Straße in die Josefstädter Straße übersiedelt.
+Das Mädchenpensionat ist von der Alser-Straße in die [Josefstädter Straße](Palais-Strozzi) übersiedelt.
