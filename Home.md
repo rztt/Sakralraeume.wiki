@@ -29,6 +29,9 @@ _[Kapelle im Mädchenpensionat](Kapelle-im-Mädchenpensionat)_
 * **Jodok-Fink-Platz 1:** [Pfarrkirche Maria Treu](Pfarrkirche-Maria-Treu),
 [Schmerzenskapelle](Schmerzenskapelle),
 [MT Antoniuskapelle](MT-Antoniuskapelle),
+[Kaiser Oratorium](Kaiser-Oratorium), 
+[linkes Oratorium](linkes-Oratorium),
+[Beichtkapelle](Beichtkapelle),
 [Taufkapelle](Taufkapelle)
 * **Josefstädter Straße 39:** _[Palais Strozzi](Palais-Strozzi)_
 * **Josefstädter Straße 46:** [Anna Kapelle](Anna-Kapelle)
