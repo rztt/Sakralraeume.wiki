@@ -4,18 +4,26 @@ Willkommen im Sakralräume Wiki!
 
 ## 2. Sakralräume in der Josefstadt sortiert nach Adresse
 
+* **Albertgasse 48:** [Kapelle Korotan](Kapelle-Korotan)
 * **Alserstraße 17:** [AV Antoniuskapelle](AV-Antoniuskapelle), [AV Krypta](AV-Krypta),
+[Kapelle im Minoritenkonvent](Kapelle-im-Minoritenkonvent),
 Kapelle des Antoniusseminars ([aktuell](Kapelle-des-Antoniusseminars-aktuell),
-[historisch](Kapelle-des-Antoniusseminars-historisch))
+_[historisch](Kapelle-des-Antoniusseminars-historisch)_)
 * **Bennogasse 15:** siehe Laudongasse 56
-* **Bennogasse 21:** [Hauskapelle der Claretiner](Hauskapelle-der-Claretiner) (5. Stock)
+* **Bennogasse 21:** [Hauskapelle der Claretiner](Hauskapelle-der-Claretiner) (5. Stock),
+[Kapelle Unbeflecktes Herz Mariä](Kapelle-Unbeflecktes-Herz-Mariae) (Erdgeschoß)
 * **Blindengasse 44:** [Elisabethheim](Elisabethheim)
 * **Feldgasse 9:** _[Frauenhospiz](Frauenhospiz)_
 * **Josefstädterstraße 5x:** _[Hauskapelle der Familie Pfundner](Hauskapelle-der-Familie-Pfundner)_
 * **Josefstädterstraße 80:** _[Blindeninstitut](Blindeninstitut)_
-* **Kinderspitalgasse 6:** [Andachtsraum im St. Anna Kinderspital](Andachtsraum-im-St.Anna)
-* **Landesgerichtsstr. 11:** [Evangelische Kapelle im Landesgericht](Evangelische-Kapelle-im-Landesgericht),
-[Jüdischer Gebetsraum im Landesgericht](Jüdischer-Gebetsraum-im-Landesgericht)
+* **Josefstädterstraße 105:** siehe Lerchenfelder Gürtel 68
+* **Kinderspitalgasse 6:** [Andachtsraum im St. Anna Kinderspital](Andachtsraum-im-St.Anna),
+[Kapelle im St. Anna Kinderspital](Kapelle-im-St.Anna)
+* **Landesgerichtsstr. 11:** [Kapelle im Landesgericht](Kapelle-im-Landesgericht),
+[Evangelische Kapelle im Landesgericht](Evangelische-Kapelle-im-Landesgericht),
+[Jüdischer Gebetsraum im Landesgericht](Jüdischer-Gebetsraum-im-Landesgericht),
+_[Kapelle im Inquisitenspital](Kapelle-im-Inquisitenspital)_
 * **Laudongasse 56:** [Islamisches Schulungszentrum](Islamisches-Schulungszentrum)
+* **Lerchenfelder Gürtel bei Nr. 68:** _[Linienwallkapelle](Linienwallkapelle)_
 * **Skodagasse 32:** [Andachtsraum Confraternität](Andachtsraum-Confraternität), 
 _[Kapelle Confraternität](Kapelle-Confraternität)_
