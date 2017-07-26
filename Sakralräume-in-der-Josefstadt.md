@@ -62,7 +62,7 @@
 1. private [Hauskapelle der Familie Pfundner](Hauskapelle-der-Familie-Pfundner)
 1. [STUWO Strozzigasse](STUWO-Strozzigasse)
 1. [Palais Strozzi](Palais-Strozzi)
-1. ?? [Palais Auersperg](Palais-Auersperg)
+1. [Palais Auersperg](Palais-Auersperg)
 1. ?? [Sanatorium Fürth](Sanatorium-Fürth) 	
 1. _private [Hauskapelle Neudeggergasse](Hauskapelle-Neudeggergasse)_
 ### sonstige Gebäude und Räume
