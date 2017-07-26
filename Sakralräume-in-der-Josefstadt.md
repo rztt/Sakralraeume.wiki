@@ -25,6 +25,8 @@
 1. [Andachtsraum im St. Anna Kinderspital](Andachtsraum-im-St.Anna)
 1. [Andachtsraum in der Confraternität](Andachtsraum-Confraternität)
 1. [Orthodoxe Hauskapelle](Orthodoxe-Hauskapelle)
+1. [Hindu-Tempel](Hindu-Tempel)
+
 
 ## Pfarre Breitenfeld (Anteil im 8. Bezirk)
 ### r.k. Gebäude und Räume
@@ -40,6 +42,8 @@
 ### sonstige Gebäude und Räume
 1. _[Methodistenkirche](Methodistenkirche)_
 1. [Islamisches Schulungszentrum](Islamisches-Schulungszentrum)
+
+
 ## Pfarre Maria Treu
 ### r.k. Gebäude und Räume
 1. [Pfarrkirche Maria Treu](Pfarrkirche-Maria-Treu)
