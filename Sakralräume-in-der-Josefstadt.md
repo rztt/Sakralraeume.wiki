@@ -51,6 +51,8 @@
 1. [Schmerzenskapelle](Schmerzenskapelle) (in der Pfarrkirche)
 1. [Taufkapelle](Taufkapelle) (hinter der Sakristei) 	
 1. [MT Antoniuskapelle](MT-Antoniuskapelle) (in der Pfarrkirche)
+1. _[Beichtkapelle](Beichtkapelle)_
+1. _Oratorien ([Kaiser Oratorium](Kaiser-Oratorium), [linkes Oratorium](linkes-Oratorium))_
 1. _[MT-Seminarkapelle](MT-Seminarkapelle)_ 	
 1. [Kapelle im ehemaligen Zimmer von P. Thaler](P.Thaler-Kapelle) 	
 1. [Anbetungskapelle](Anbetungskapelle) (neben der Pfarrkanzlei, ehem. Pfarrerbüro) 	
