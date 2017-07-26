@@ -42,6 +42,7 @@ _[Kapelle im Inquisitenspital](Kapelle-im-Inquisitenspital)_,
 * **Laudongasse 56:** [Islamisches Schulungszentrum](Islamisches-Schulungszentrum)
 * **Lerchenfelder Gürtel bei Nr. 68:** _[Linienwallkapelle](Linienwallkapelle)_
 * **Neudeggergasse 12:** _[Synagoge Neudeggergasse](Synagoge-Neudeggergasse)_
+* **Piaristengasse 45:** [Gymnasiumkapelle](Gymnasiumkapelle)
 * **Skodagasse 32:** [Andachtsraum Confraternität](Andachtsraum-Confraternität), 
 _[Kapelle Confraternität](Kapelle-Confraternität)_
 * **Trautsongasse:** Gemeindesaal der Methodistnekirche [Hinweis im Wien-Wiki](https://www.wien.gv.at/wiki/index.php/Methodistenkirche_(8,_Bennogasse_11))
