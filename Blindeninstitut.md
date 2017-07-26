@@ -1,6 +1,6 @@
 Murauer
 
-**Adresse:** Josefstädterstraße 80
+**Adresse:** Josefstädter Straße 80
 
 **Norbert Lindner:**
 Die Beschäftigungsanstalt für erwachsene Blinde, in der Bevölkerung im 20. Jahrhundert nur das „Blindenheim“ genannt, hatte auch eine Kapelle.
