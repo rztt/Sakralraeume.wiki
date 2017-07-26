@@ -15,4 +15,7 @@ Erwähnenswert ist auch die Tatsache, dass die Orgel über kein elektrisches Geb
 
 Im Inneren der Kirche ist die Schmerzenskapelle auf der linken Seite. Die Kapelle hat auch einen direkten Zugang zum Kloster und damit zur Volksschule.
 
+**Gerhard Schmitt:**
+Die Orgel hat inzwischen ein elektrisches Gebläse.
+"Das Vesperbild „Maria de Malta“" ist eine Statue der schmerzhaften Mutter Gottes, die früher in der Malteserkirche in der Kärntnerstraße aufgestellt war.
 
