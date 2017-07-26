@@ -31,6 +31,7 @@ _[Kapelle im Mädchenpensionat](Kapelle-im-Mädchenpensionat)_
 [MT Antoniuskapelle](MT-Antoniuskapelle),
 [Taufkapelle](Taufkapelle)
 * **Josefstädter Straße 39:** _[Palais Strozzi](Palais-Strozzi)_
+* ** Josefstädter Straße 46:** [Anna Kapelle](Anna-Kapelle)
 * **Josefstädter Straße 5x:** _[Hauskapelle der Familie Pfundner](Hauskapelle-der-Familie-Pfundner)_
 * **Josefstädter Straße 80:** _[Blindeninstitut](Blindeninstitut)_
 * **Josefstädter Straße 105:** siehe Lerchenfelder Gürtel 68
