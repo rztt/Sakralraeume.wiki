@@ -51,7 +51,7 @@ _[Kapelle im Inquisitenspital](Kapelle-im-Inquisitenspital)_,
 * **Lerchenfelder Gürtel bei Nr. 68:** _[Linienwallkapelle](Linienwallkapelle)_
 * **Neudeggergasse 10:** _[Hauskapelle Neudeggergasse](Hauskapelle-Neudeggergasse)_
 * **Neudeggergasse 12:** _[Synagoge Neudeggergasse](Synagoge-Neudeggergasse)_
-* **Pfeilgasse 6:** [Pfeilheim Kapelle](Pfeilheim-Kapelle)
+* **Pfeilgasse 4-6:** [Pfeilheim Kapelle](Pfeilheim-Kapelle)
 * **Piaristengasse 43:** [Kapelle im ehemaligen Zimmer von P. Thaler](P.Thaler-Kapelle),
 [Anbetungskapelle](Anbetungskapelle),
 _[MT-Seminarkapelle](MT-Seminarkapelle)_
