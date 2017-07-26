@@ -49,7 +49,7 @@
 ### r.k. Gebäude und Räume
 1. [Pfarrkirche Maria Treu](Pfarrkirche-Maria-Treu)
 1. [Schmerzenskapelle](Schmerzenskapelle) (in der Pfarrkirche)
-1. Taufkapelle (hinter der Sakristei) 	
+1. [Taufkapelle](Taufkapelle) (hinter der Sakristei) 	
 1. Antoniuskapelle (in der Pfarrkirche)
 1. Kapelle im ehemaligen Zimmer von P. Thaler 	
 1. Anbetungskapelle (neben der Pfarrkanzlei, ehem. Pfarrerbüro) 	
