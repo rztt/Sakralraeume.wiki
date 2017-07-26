@@ -1,4 +1,4 @@
-**Adresse:** Alserstraße 17
+**Adresse:** Alser Straße 17
 
 **Bilder:**
 * [Außenansicht](http://www.diakon.at/Sakralbauten/066.jpg)
