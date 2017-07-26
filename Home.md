@@ -25,7 +25,8 @@ _[historisch](Kapelle-des-Antoniusseminars-historisch)_),
 * **Florianigasse 41:** [Bethaus Florianigasse](Bethaus-Florianigasse)
 * **Florianigasse 5x:** [Orthodoxe Hauskapelle](Orthodoxe-Hauskapelle)
 * **Hernalser Gürtel 6-8:** [Polizeiliches Anhaltelager](Polizeiliches-Anhaltelager)
-* **Jodok-Fink-Platz (1?):** [Pfarrkirche Maria Treu](Pfarrkirche-Maria-Treu)
+* **Jodok-Fink-Platz 1:** [Pfarrkirche Maria Treu](Pfarrkirche-Maria-Treu),
+[Schmerzenskapelle](Schmerzenskapelle)
 * **Josefstädterstraße 5x:** _[Hauskapelle der Familie Pfundner](Hauskapelle-der-Familie-Pfundner)_
 * **Josefstädterstraße 80:** _[Blindeninstitut](Blindeninstitut)_
 * **Josefstädterstraße 105:** siehe Lerchenfelder Gürtel 68
