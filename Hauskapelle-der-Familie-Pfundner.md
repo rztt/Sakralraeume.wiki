@@ -1,1 +1,1 @@
-**Adresse:** Josefstädterstraße 50 oder 52
+**Adresse:** Josefstädter Straße 50 oder 52
