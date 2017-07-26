@@ -63,7 +63,7 @@
 1. [Palais Strozzi](Palais-Strozzi)
 1. ?? [Palais Auersperg](Palais-Auersperg)
 1. ?? [Sanatorium Fürth](Sanatorium-Fürth) 	
-1. private [Hauskapelle Neudeggergasse](Hauskapelle-Neudeggergasse)
+1. _private [Hauskapelle Neudeggergasse](Hauskapelle-Neudeggergasse)_
 ### sonstige Gebäude und Räume
 1. _[Synagoge Neudeggergasse](Synagoge-Neudeggergasse)_ 
 1. _[Bethaus Florianigasse](Bethaus-Florianigasse)_
