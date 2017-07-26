@@ -60,7 +60,7 @@
 1. private [Hauskapelle der Familie Pfundner](Hauskapelle-der-Familie-Pfundner)
 1. Stuwo, Strozzigasse 	Ing.Pertl
 1. Palais Strozzi- Hauskapelle 	BDA (Gangelmayer?)
-1. Palais Auersperg –Kapelle? 	
+1. [Palais Auersperg](Palais Auersperg)
 1. [Sanatorium Fürth](Sanatorium-Fürth) 	
 1. [Hauskapelle Neudeggergasse](Hauskapelle-Neudeggergasse)
 ### sonstige Gebäude und Räume
