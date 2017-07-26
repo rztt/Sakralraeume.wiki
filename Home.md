@@ -28,6 +28,7 @@ _[Kapelle im Mädchenpensionat](Kapelle-im-Mädchenpensionat)_
 * **Hernalser Gürtel 6-8:** [Polizeiliches Anhaltelager](Polizeiliches-Anhaltelager)
 * **Jodok-Fink-Platz 1:** [Pfarrkirche Maria Treu](Pfarrkirche-Maria-Treu),
 [Schmerzenskapelle](Schmerzenskapelle),
+[MT Antoniuskapelle](MT-Antoniuskapelle),
 [Taufkapelle](Taufkapelle)
 * **Josefstädter Straße 39:** _[Palais Strozzi](Palais-Strozzi)_
 * **Josefstädter Straße 5x:** _[Hauskapelle der Familie Pfundner](Hauskapelle-der-Familie-Pfundner)_
