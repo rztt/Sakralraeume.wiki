@@ -1,4 +1,4 @@
-**Adresse:**  Alserstrasse 7
+**Adresse:**  Alser Strasse 7
 
 **Bilder:** nur Außenansichten des Hauses
 
