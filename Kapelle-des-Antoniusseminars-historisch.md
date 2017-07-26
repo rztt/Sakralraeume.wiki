@@ -1,4 +1,4 @@
-**Adresse:** Alserstraße 17
+**Adresse:** Alser Straße 17
 
 **Bilder:**
 * [Seminarkapelle mit Jugendlichen](http://www.diakon.at/Sakralbauten/Seminarkapelle-historisch.jpg)
