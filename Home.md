@@ -5,8 +5,8 @@ Willkommen im Sakralräume Wiki!
 ## 2. Sakralräume in der Josefstadt sortiert nach Adresse
 
 * **Albertgasse 48:** [Kapelle Korotan](Kapelle-Korotan)
-* **Alserstrasse 7:** _[Privatkapelle](Privatkapelle-Alserstrasse-7)_
-* **Alserstraße 17:** [Pfarrkirche Allerheiligste Dreifaltigkeit](Pfarrkirche-Allerheiligste-Dreifaltigkeit),
+* **Alser Strasse 7:** _[Privatkapelle](Privatkapelle-Alserstrasse-7)_
+* **Alser Straße 17:** [Pfarrkirche Allerheiligste Dreifaltigkeit](Pfarrkirche-Allerheiligste-Dreifaltigkeit),
 [AV Antoniuskapelle](AV-Antoniuskapelle), [AV Krypta](AV-Krypta),
 [Kapelle im Minoritenkonvent](Kapelle-im-Minoritenkonvent),
 Kapelle des Antoniusseminars ([aktuell](Kapelle-des-Antoniusseminars-aktuell),
@@ -14,7 +14,8 @@ _[historisch](Kapelle-des-Antoniusseminars-historisch)_),
 [P. Kolbe Kapelle](P.-Kolbe-Kapelle),
 [Schwestern Jesu](Schwestern-Jesu),
 [Styler Missionsschwestern](Styler-Missionsschwestern)
-* **Alserstraße 19:** [Preshitharam Missionsschwestern](Preshitharam-Missionsschwestern)
+* **Alser Straße 19:** [Preshitharam Missionsschwestern](Preshitharam-Missionsschwestern),
+[Kapelle im Mädchenpensionat](Kapelle-im-Mädchenpensionat)
 * **Bennogasse 11:** [Methodistenkirche](Methodistenkirche)
 * **Bennogasse 15:** siehe Laudongasse 56
 * **Bennogasse 21:** [Hauskapelle der Claretiner](Hauskapelle-der-Claretiner) (5. Stock),
@@ -27,9 +28,10 @@ _[historisch](Kapelle-des-Antoniusseminars-historisch)_),
 * **Hernalser Gürtel 6-8:** [Polizeiliches Anhaltelager](Polizeiliches-Anhaltelager)
 * **Jodok-Fink-Platz 1:** [Pfarrkirche Maria Treu](Pfarrkirche-Maria-Treu),
 [Schmerzenskapelle](Schmerzenskapelle)
-* **Josefstädterstraße 5x:** _[Hauskapelle der Familie Pfundner](Hauskapelle-der-Familie-Pfundner)_
-* **Josefstädterstraße 80:** _[Blindeninstitut](Blindeninstitut)_
-* **Josefstädterstraße 105:** siehe Lerchenfelder Gürtel 68
+* **Josefstädter Straße 39:** _[Palais Strozzi](Palais-Strozzi)_
+* **Josefstädter Straße 5x:** _[Hauskapelle der Familie Pfundner](Hauskapelle-der-Familie-Pfundner)_
+* **Josefstädter Straße 80:** _[Blindeninstitut](Blindeninstitut)_
+* **Josefstädter Straße 105:** siehe Lerchenfelder Gürtel 68
 * **Kinderspitalgasse 6:** [Andachtsraum im St. Anna Kinderspital](Andachtsraum-im-St.Anna),
 [Kapelle im St. Anna Kinderspital](Kapelle-im-St.Anna)
 * **Lammgasse 1:** [Hindu Tempel](Hindu-Tempel)
