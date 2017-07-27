@@ -68,10 +68,11 @@ _[Kapelle Confraternität](Kapelle-Confraternität)_
 
 ## 3. Konventionen
 1. Die Schreibweise der Straßennamen folgt der Schreibweise im [Online Stadtpan](https://www.wien.gv.at/stadtplan/)
-1. Kursiv (italic) geschriebene Einträge in den Listen bedeuten, dass der Jeweilige sakralraum entweder nicht mehr existiert (abgerissen wurde) oder derzeit nur profan verwendet wird.
-1. Die mit "Norbert Lindner" eingeleiteten Zitate beziehen sich auf 
-`Spaziergang durch die Josefstadt`
-`Gottesdienststätten im Bezirk Josefstadt und in der Vorstadt Alservorstadt`
-`Von Norbert Linder`
-Dort wird auch auf ein Copyright © Sutton Verlag, 2012-04-30, www.suttonverlag.at verwiesen. Am angegebenen Link gibt es aber keinen Eintrag dieses Büchleins.
+1. Kursiv (italic) geschriebene Einträge in den Listen bedeuten, dass der jeweilige Sakralraum entweder nicht mehr existiert (abgerissen wurde) oder derzeit nur profan verwendet wird.
 1. An einer Erfassung des Copyrights der Bilder wird noch gearbeitet.
+1. Die mit "Norbert Lindner" eingeleiteten Zitate beziehen sich auf   
+>Spaziergang durch die Josefstadt   
+Gottesdienststätten im Bezirk Josefstadt und in der Vorstadt Alservorstadt   
+Von Norbert Linder    
+
+Dort wird auch auf ein Copyright © Sutton Verlag, 2012-04-30, www.suttonverlag.at verwiesen. Am angegebenen Link gibt es aber keinen Eintrag dieses Büchleins.
