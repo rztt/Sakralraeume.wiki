@@ -10,7 +10,7 @@ Laut dem [Stattplan von Wien](https://www.wien.gv.at/stadtplan/) ist für die Ki
 * [Innenansicht](https://www.facebook.com/AV.BF.MT/photos/a.991593417555864.1073741829.988684477846758/1002312053150667/?type=3&theater)
 * [Kinderecke](https://www.facebook.com/AV.BF.MT/photos/a.991593417555864.1073741829.988684477846758/1002312073150665/?type=3&theater)
 * [Buch aus Sammlung Norbert Lindner](http://www.diakon.at/Sakralbauten/BF_K05.pdf)
-* [AKON/Österreichische Nationalbibliothek](http://www.diakon.at/Sakralbauten/AKON_AK036_402.jpg)
+* [AKON/Österreichische Nationalbibliothek](http://www.diakon.at/Sakralbauten/AKON_AK054_284.jpg)
  Datierung: vor 1905; Verlag: Ledermann; Beschreibung: Breitenfelder-Kirche 
 
 **Norbert Lindner:**
