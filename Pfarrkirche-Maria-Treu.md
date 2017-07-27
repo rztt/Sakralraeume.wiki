@@ -5,6 +5,7 @@
 **Bilder:**
 
 * [AKON/Österreichische Nationalbibliothek](http://www.diakon.at/Sakralbauten/AKON_AK020_528.jpg)
+* [Virtueller Kirchenführer](http://www.mariatreu.at/geschichte-kirche-und-raeumlichkeiten/virtueller-kirchenfuehrer/)
 
 **Gerhard Schmitt:**
 Laut dem [Stattplan von Wien](https://www.wien.gv.at/stadtplan/) sollte die Kirche wohl die Hausnummer Jodok-Fink-Platz 1 haben, da diese Nummer nicht vergeben ist. Die Pfarrkanzlei ist über die Adresse Piaristengasse 43 erreichbar.
