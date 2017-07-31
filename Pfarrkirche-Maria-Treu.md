@@ -8,6 +8,7 @@
  Datierung: vor 1907; Verlag: Ledermann; Beschreibung: Pfarrkirche zu Maria Treu 
 * [AKON/Österreichische Nationalbibliothek](http://www.diakon.at/Sakralbauten/AKON_AK024_201.jpg)
  Datierung: vor 1907; Verlag: Ledermann; Beschreibung: Pfarrkirche zu Maria Treu 
+* [PHOTOgraphy Charlie Schwarz](https://www.facebook.com/PHOTOgraphy.Charlie.Schwarz/photos/a.1266977153319541.1073741939.5860224380816) 30. Juli 2017
 * [Virtueller Kirchenführer](http://www.mariatreu.at/geschichte-kirche-und-raeumlichkeiten/virtueller-kirchenfuehrer/)
 
 **Gerhard Schmitt:**
