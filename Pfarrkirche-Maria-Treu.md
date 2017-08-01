@@ -10,6 +10,10 @@
  Datierung: vor 1907; Verlag: Ledermann; Beschreibung: Pfarrkirche zu Maria Treu 
 * [PHOTOgraphy Charlie Schwarz](https://www.facebook.com/PHOTOgraphy.Charlie.Schwarz/photos/a.1266977153319541.1073741939.5860224380816) 30. Juli 2017
 * [Virtueller Kirchenführer](http://www.mariatreu.at/geschichte-kirche-und-raeumlichkeiten/virtueller-kirchenfuehrer/)
+* [Nostalgia Vienna](https://www.facebook.com/238341929694182/photos/a.238379369690438.1073741828.238341929694182/412388468956193/?type=3&theater) 1860, Paradeplatz am Josefstädter Glacis - heute steht hier das Rathaus.
+In der Bildmitte das Militärgeographische Institut, dahinter die Piaristenkirche, links hinten die Altlerchenfelder Pfarrkirche. Militärparade anlässlich des 30. Geburtstages von Kaiser Franz Josef am 18. August 1860.
+K.k. Hof- und Staatsdruckerei
+Fotograf unbekannt
 
 **Gerhard Schmitt:**
 Laut dem [Stattplan von Wien](https://www.wien.gv.at/stadtplan/) sollte die Kirche wohl die Hausnummer Jodok-Fink-Platz 1 haben, da diese Nummer nicht vergeben ist. Die Pfarrkanzlei ist über die Adresse Piaristengasse 43 erreichbar.
