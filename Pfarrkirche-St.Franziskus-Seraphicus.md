@@ -12,6 +12,8 @@ Laut dem [Stattplan von Wien](https://www.wien.gv.at/stadtplan/) ist für die Ki
 * [Buch aus Sammlung Norbert Lindner](http://www.diakon.at/Sakralbauten/BF_K05.pdf)
 * [AKON/Österreichische Nationalbibliothek](http://www.diakon.at/Sakralbauten/AKON_AK054_284.jpg)
  Datierung: vor 1905; Verlag: Ledermann; Beschreibung: Breitenfelder-Kirche 
+* [Nostalgia Vienna](https://www.facebook.com/238341929694182/photos/a.238379369690438.1073741828.238341929694182/325998077595233/?type=3&theater) 5.7.1962, Stadtbahnstation Lerchenfelder Straße (heute Josefstädter Straße, U6) J-Wagen
+<http://www.bildstrecke.at/>
 
 **Norbert Lindner:**
 Breitenfelder Kirche
