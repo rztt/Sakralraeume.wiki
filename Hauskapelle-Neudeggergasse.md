@@ -2,6 +2,7 @@
 
 **Adresse:** Neudeggergasse 10
 
+**Gerhard Schmitt:**
 Ob das wirklich ein sakrales Gebäude ist/war, ist nicht sicher. Laut Dehio ist es angeblich ein Salettl.
 
 **Bilder:**
