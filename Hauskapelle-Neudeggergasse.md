@@ -2,6 +2,8 @@
 
 **Adresse:** Neudeggergasse 10
 
+Ob das wirklich ein sakrales Gebäude ist/war, ist nicht sicher. Laut Dehio ist es angeblich ein Salettl.
+
 **Bilder:**
 
 * [Bild der Kapelle](http://www.diakon.at/Sakralbauten/weihnachten%202016.jpeg) zu Weihnachten 2016 (c) Mag. Eva Völkel 
