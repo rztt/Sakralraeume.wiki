@@ -54,7 +54,7 @@ rechteckiger eingeschossiger Versammlungssaal mit Glasdach und einfacher Einrich
 **Gerhard Schmitt:**
 Laut den Angaben im [Wien-Wiki](https://www.wien.gv.at/wiki/index.php/Methodistenkirche_(8,_Bennogasse_11)) sollte die Kirche noch bestehen. Auf den Web-Seiten der [Methodistenkirche](http://www.emk.at/Gemeinden) wird diese Kirche allerdings nicht angeführt.
 
-**Friedrich Achleitner**
+**Friedrich Achleitner:** 
 Österreichische Architektur, Band III/I. Reprint 1990, Residenz Verlag 2010
 Seite 220
 
