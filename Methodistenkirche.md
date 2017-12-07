@@ -35,28 +35,29 @@ Belgien). In Österreich gehören sie als Minderheit mit 1.500 Mitgliedern zur w
 Evangelisch-methodistischen Kirche (United Methodist Church), die in vielen Ländern
 Amerikas, Europas, Afrikas und Asiens vertreten ist, und zu der 12 Millionen Menschen
 gehören.
+
 Die Evangelisch-methodistische Kirche ist seit 1870 in Österreich und seit 1951 staatlich
 anerkannt. Sie ist ökumenisch engagiert und gehört dem Ökumenischen Rat der Kirchen in
 Österreich an. Mit der Evangelischen Kirche A.B. und H.B. besteht Kirchengemeinschaft, die
 Kanzel- und Abendmahlsgemeinschaft, gemeinsamen Religionsunterricht und wo immer
 möglich eine Zusammenarbeit im pastoralen und diakonischen Bereich einschließt.
-Methodisten-Kapelle, Bennogasse 11. Erb. 1927 von Leo Kammel auf den Fundamenten
-einer aufgelassenen Fabrik. Ebenerdiger Saalbau auf erhöhtem. Souterrain. Eingang mit
-gemauerten spitzwinkeligen Rahmenprofilen; rechteckiger eingeschossiger
-Versammlungssaal mit Glasdach und einfacher Einrichtung.
-Bauherr: Bischöfliche Methodistenkirche
-Entwurf: Leo Kammel
-Ausführung: A. R. Bergmann & Co. 1926/27
-Die eindrucksvoll schlichte und räumlich klar organisierte Anlage nahm etwas vorweg, was
-innerhalb einer offenen katholischen Kirche erst in den fünfziger Jahren als
-Seelsorgerzentrum entwickelt wurde. Der eineinhalb Geschosse hohe, von oben und von der
-Seite belichtete Betsaal wird über die Empore betreten, die auf der Höhe des Vorraumes und
-eines kleinen Saales liegt, der für gesellschaftliche Zwecke benutzt, aber auch mit dem
-großen Saal verbunden werden kann. Durch das Absenken der Eingangsebene kann die
-kleine Anlage straßenseitig zweigeschossig genutzt werden, und zwar in Verbindung mit
-einem gebogenen, wenn auch einsehbaren Freiraum. Die Architektur Kammels zeigt beim
-Portal Sporen von Expressionismus, insgesamt macht sie aber einen energischen Schritt in
-Richtung „Neue Sachlichkeit“.
+
+** Gerhard Schmitt**
+Quelle dieses Lindner-Textes zumindest teilweise aus F. Achleitner daher soweit dort enthalten von mir entfernt. 
+
+Methodisten-Kapelle, 
+Erb. 1927 von Leo Kammel auf den Fundamenten einer aufgelassenen Fabrik. 
+Ebenerdiger Saalbau auf erhöhtem. Souterrain. Eingang mit gemauerten spitzwinkeligen Rahmenprofilen; 
+rechteckiger eingeschossiger Versammlungssaal mit Glasdach und einfacher Einrichtung.
+
 
 **Gerhard Schmitt:**
 Laut den Angaben im [Wien-Wiki](https://www.wien.gv.at/wiki/index.php/Methodistenkirche_(8,_Bennogasse_11)) sollte die Kirche noch bestehen. Auf den Web-Seiten der [Methodistenkirche](http://www.emk.at/Gemeinden) wird diese Kirche allerdings nicht angeführt.
+
+**Friedrich Achleitner**
+Österreichische Architektur, Band III/I. Reprint 1990, Residenz Verlag 2010
+Seite 220
+
+Bennogasse 11, Methodisten Kirche, BH: Bischöfliche Methodistenkirche, E: Leo Kammel, A: A. R. Bergmann & Co., 1926/27
+
+Die eindrucksvoll schlichte und räumlich klug organisierte Anlage nahm etwas vorweg, was lnnerhalb einer „offenen katholischen Kirche« erst in den fünfziger Jahren als Seelsorgezentrum entwickelt wurde. Der eineinhalb Geschosse hohe, von oben und von der Seite belichtete Betsaal wird über die Empore betreten, die auf der Höhe des Vorraumes und eines kleinen Saales liegt, der für gesellschaftliche Zwecke benutz, aber auch mit dem großen Saal optisch verbunden weden kann. Durch das Absenken das Vorgartens und das Anheben der Eingangsebene kann die kleine Anlage straßenseitig zweigeschossig genutzt werden, und zwar in Verbindung mit einem geborgenen, wenn auch einsehbaren Freiraum. Die Architektur Kammels zeigt beim Portal noch Spuren von Expressionismus, insgesamt macht sie aber einen energischen Schritt in Richtung "Neue Sachlichkeit".
