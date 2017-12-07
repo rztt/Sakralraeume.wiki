@@ -61,3 +61,6 @@ Seite 220
 Bennogasse 11, Methodisten Kirche, BH: Bischöfliche Methodistenkirche, E: Leo Kammel, A: A. R. Bergmann & Co., 1926/27
 
 Die eindrucksvoll schlichte und räumlich klug organisierte Anlage nahm etwas vorweg, was lnnerhalb einer „offenen katholischen Kirche« erst in den fünfziger Jahren als Seelsorgezentrum entwickelt wurde. Der eineinhalb Geschosse hohe, von oben und von der Seite belichtete Betsaal wird über die Empore betreten, die auf der Höhe des Vorraumes und eines kleinen Saales liegt, der für gesellschaftliche Zwecke benutz, aber auch mit dem großen Saal optisch verbunden weden kann. Durch das Absenken das Vorgartens und das Anheben der Eingangsebene kann die kleine Anlage straßenseitig zweigeschossig genutzt werden, und zwar in Verbindung mit einem geborgenen, wenn auch einsehbaren Freiraum. Die Architektur Kammels zeigt beim Portal noch Spuren von Expressionismus, insgesamt macht sie aber einen energischen Schritt in Richtung "Neue Sachlichkeit".
+
+**Bilder:**
+* [Grundriß](https://www.diakonat.at/Sakralbauten/Methodistenkirche - Grundriß.jpg) aus F. Achleitner
