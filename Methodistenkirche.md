@@ -42,7 +42,7 @@ anerkannt. Sie ist ökumenisch engagiert und gehört dem Ökumenischen Rat der K
 Kanzel- und Abendmahlsgemeinschaft, gemeinsamen Religionsunterricht und wo immer
 möglich eine Zusammenarbeit im pastoralen und diakonischen Bereich einschließt.
 
-** Gerhard Schmitt**
+**Gerhard Schmitt**
 Quelle dieses Lindner-Textes zumindest teilweise aus F. Achleitner daher soweit dort enthalten von mir entfernt. 
 
 Methodisten-Kapelle, 
