@@ -52,9 +52,9 @@ _[Kapelle im Inquisitenspital](Kapelle-im-Inquisitenspital)_,
 * **Neudeggergasse 10:** _[Hauskapelle Neudeggergasse](Hauskapelle-Neudeggergasse)_
 * **Neudeggergasse 12:** _[Synagoge Neudeggergasse](Synagoge-Neudeggergasse)_
 * **Pfeilgasse 4-6:** [Pfeilheim Kapelle](Pfeilheim-Kapelle)
-* **Piaristengasse 43:** [MT Seminarkapelle (neu)](MT Seminarkapelle (neu)),
+* **Piaristengasse 43:** [MT Seminarkapelle (neu)](MT-Seminarkapelle-(neu)),
 [Anbetungskapelle](Anbetungskapelle),
-_[MT Seminarkapelle (alt)](MT Seminarkapelle (alt))_
+_[MT Seminarkapelle (alt)](MT-Seminarkapelle-(alt))_
 * **Piaristengasse 45:** [Gymnasiumkapelle](Gymnasiumkapelle)
 * **Schmidgasse 12:** [Sanatorium Fürth](Sanatorium-Fürth)
 * **Schönborngasse 14:** [Kapelle der Oblatinnen](Kapelle-der-Oblatinnen)
