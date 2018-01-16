@@ -74,4 +74,5 @@
 1. [Kirche Jesu Christi der Heiligen der Letzten Tage](Mormonen)
 ## Pfarre Altlerchenfeld (Anteil im 8. Bezirk)
 ### r.k. Gebäude und Räume
+Laut Diakon Georg Pawlik gibt es keine Sakralräume in dem in der Josefstadt gelegenen Teil der Pfarre Altlerchenfeld.
 ### sonstige Gebäude und Räume
