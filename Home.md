@@ -52,7 +52,7 @@ _[Kapelle im Inquisitenspital](Kapelle-im-Inquisitenspital)_,
 * **Neudeggergasse 10:** _[Hauskapelle Neudeggergasse](Hauskapelle-Neudeggergasse)_
 * **Neudeggergasse 12:** _[Synagoge Neudeggergasse](Synagoge-Neudeggergasse)_
 * **Pfeilgasse 4-6:** [Pfeilheim Kapelle](Pfeilheim-Kapelle)
-* **Piaristengasse 43:** [Kapelle im ehemaligen Zimmer von P. Thaler](P.Thaler-Kapelle),
+* **Piaristengasse 43:** [Seminarkapelle](Seminarkapelle),
 [Anbetungskapelle](Anbetungskapelle),
 _[MT-Seminarkapelle](MT-Seminarkapelle)_
 * **Piaristengasse 45:** [Gymnasiumkapelle](Gymnasiumkapelle)
