@@ -53,8 +53,8 @@
 1. [MT Antoniuskapelle](MT-Antoniuskapelle) (in der Pfarrkirche)
 1. _[Beichtkapelle](Beichtkapelle)_
 1. _Oratorien ([Kaiser Oratorium](Kaiser-Oratorium), [linkes Oratorium](linkes-Oratorium))_
-1. _[MT-Seminarkapelle](MT-Seminarkapelle)_ 	
-1. [Kapelle im ehemaligen Zimmer von P. Thaler](P.Thaler-Kapelle) 	
+1. _[MT Seminarkapelle (alt)](MT-Seminarkapelle-(alt))_ 	
+1. [MT Seminarkapelle (neu)](MT-Seminarkapelle-(neu)) 	
 1. [Anbetungskapelle](Anbetungskapelle) (neben der Pfarrkanzlei, ehem. Pfarrerbüro) 	
 1. [Gymnasiumkapelle](Gymnasiumkapelle) (Kapelle des Löwenburg’schen Konvikt)
 1. [Pfeilheim Kapelle](Pfeilheim-Kapelle)
