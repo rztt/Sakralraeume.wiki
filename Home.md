@@ -54,7 +54,7 @@ _[Kapelle im Inquisitenspital](Kapelle-im-Inquisitenspital)_,
 * **Pfeilgasse 4-6:** [Pfeilheim Kapelle](Pfeilheim-Kapelle)
 * **Piaristengasse 43:** [MT Seminarkapelle (neu)](MT Seminarkapelle (neu)),
 [Anbetungskapelle](Anbetungskapelle),
-_[MT-Seminarkapelle (alt)](MT-Seminarkapelle (alt))_
+_[MT Seminarkapelle (alt)](MT Seminarkapelle (alt))_
 * **Piaristengasse 45:** [Gymnasiumkapelle](Gymnasiumkapelle)
 * **Schmidgasse 12:** [Sanatorium Fürth](Sanatorium-Fürth)
 * **Schönborngasse 14:** [Kapelle der Oblatinnen](Kapelle-der-Oblatinnen)
